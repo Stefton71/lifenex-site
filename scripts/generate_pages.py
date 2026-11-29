@@ -716,7 +716,7 @@ PRIVACY = {
     <ul>
       <li>i contatori delle analisi AI, legati all’abbonamento Apple;</li>
       <li>un identificativo casuale del dispositivo, il suo token per le notifiche e un’impronta non reversibile del codice che Apple assegna al download;</li>
-      <li>dati tecnici del dispositivo: modello, versione di iOS e dell’app, paese dello store, se è abbinato un Apple Watch;</li>
+      <li>dati tecnici del dispositivo: modello, versione di iOS e dell’app, paese dello store, se è abbinato un Apple Watch e i modelli degli orologi che registrano il battito in Salute (solo marca e modello, mai le misure);</li>
       <li>date di apertura, quante volte usi pagine, funzioni e grafici, anche per tipo di sport, solo il numero e mai i valori, e quali messaggi dell’app hai visto;</li>
       <li>se rispondi a un questionario nell’app, le risposte che scegli e il testo che scrivi (fino a 300 caratteri). Ti chiediamo di non scriverci dati personali o di salute.</li>
     </ul>
@@ -782,7 +782,7 @@ PRIVACY = {
     <ul>
       <li>AI analysis counters, linked to the Apple subscription;</li>
       <li>a random device identifier, its notification token and an irreversible fingerprint of the code Apple assigns to the download;</li>
-      <li>technical device data: model, iOS and app version, store country, whether an Apple Watch is paired;</li>
+      <li>technical device data: model, iOS and app version, store country, whether an Apple Watch is paired and the models of the watches that record heart rate in Health (make and model only, never the readings);</li>
       <li>opening dates, how many times you use pages, features and charts, also by type of sport, the number only and never the values, and which app messages you saw;</li>
       <li>if you answer a questionnaire in the app, the answers you pick and the text you write (up to 300 characters). Please don’t include personal or health details.</li>
     </ul>
@@ -848,7 +848,7 @@ PRIVACY = {
     <ul>
       <li>les compteurs d’analyses IA, liés à l’abonnement Apple ;</li>
       <li>un identifiant aléatoire de l’appareil, son jeton de notifications et une empreinte irréversible du code qu’Apple attribue au téléchargement ;</li>
-      <li>des données techniques de l’appareil : modèle, version d’iOS et de l’app, pays de l’App Store, présence d’une Apple Watch jumelée ;</li>
+      <li>des données techniques de l’appareil : modèle, version d’iOS et de l’app, pays de l’App Store, présence d’une Apple Watch jumelée et modèles des montres qui enregistrent la fréquence cardiaque dans Santé (marque et modèle uniquement, jamais les mesures) ;</li>
       <li>les dates d’ouverture, le nombre d’utilisations des pages, fonctions et graphiques, y compris par type de sport, uniquement le nombre et jamais les valeurs, et les messages de l’app que vous avez vus ;</li>
       <li>si vous répondez à un questionnaire dans l’app, les réponses choisies et le texte écrit (300 caractères au plus). Merci de ne pas y mettre de données personnelles ou de santé.</li>
     </ul>
@@ -914,7 +914,7 @@ PRIVACY = {
     <ul>
       <li>die Zähler der KI-Analysen, verknüpft mit dem Apple-Abo;</li>
       <li>eine zufällige Gerätekennung, sein Token für Mitteilungen und ein nicht umkehrbarer Fingerabdruck des Codes, den Apple dem Download zuweist;</li>
-      <li>technische Gerätedaten: Modell, iOS- und App-Version, App-Store-Land, ob eine Apple Watch gekoppelt ist;</li>
+      <li>technische Gerätedaten: Modell, iOS- und App-Version, App-Store-Land, ob eine Apple Watch gekoppelt ist, und die Modelle der Uhren, die die Herzfrequenz in Health aufzeichnen (nur Marke und Modell, nie die Messwerte);</li>
       <li>Öffnungsdaten, wie oft du Seiten, Funktionen und Diagramme nutzt, auch nach Sportart, nur die Anzahl und nie die Werte, und welche App-Mitteilungen du gesehen hast;</li>
       <li>wenn du in der App einen Fragebogen beantwortest, die gewählten Antworten und den Text, den du schreibst (bis zu 300 Zeichen). Bitte keine persönlichen oder Gesundheitsdaten.</li>
     </ul>
@@ -980,7 +980,7 @@ PRIVACY = {
     <ul>
       <li>los contadores de análisis de IA, vinculados a la suscripción de Apple;</li>
       <li>un identificador aleatorio del dispositivo, su token de notificaciones y una huella no reversible del código que Apple asigna a la descarga;</li>
-      <li>datos técnicos del dispositivo: modelo, versión de iOS y de la app, país de la tienda, si hay un Apple Watch enlazado;</li>
+      <li>datos técnicos del dispositivo: modelo, versión de iOS y de la app, país de la tienda, si hay un Apple Watch enlazado y los modelos de los relojes que registran la frecuencia cardíaca en Salud (solo marca y modelo, nunca las mediciones);</li>
       <li>fechas de apertura, cuántas veces usas páginas, funciones y gráficos, también por tipo de deporte, solo el número y nunca los valores, y qué mensajes de la app has visto;</li>
       <li>si respondes a un cuestionario en la app, las respuestas que eliges y el texto que escribes (hasta 300 caracteres). Te pedimos que no incluyas datos personales ni de salud.</li>
     </ul>
