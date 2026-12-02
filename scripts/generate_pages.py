@@ -679,7 +679,7 @@ PRIVACY = {
     "it": {
         "title": "Privacy — LifeNex",
         "h1": "Informativa sulla privacy",
-        "meta": 'Titolare: Stefano Toncelli · Contatto: <a href="mailto:support@lifenex.it">support@lifenex.it</a><br>Ultimo aggiornamento: 23 novembre 2026',
+        "meta": 'Titolare: Stefano Toncelli · Contatto: <a href="mailto:support@lifenex.it">support@lifenex.it</a><br>Ultimo aggiornamento: 2 dicembre 2026',
         "nav": "Privacy",
         "contact": "Contatti",
         "back": "Torna alla home",
@@ -701,13 +701,16 @@ PRIVACY = {
     <p><strong>Analisi intelligente con AI (opzionale):</strong> solo se attivi il consenso «Lettura intelligente» in Preferenze e chiedi tu una lettura (Genera / Aggiorna), LifeNex invia <strong>riassunti numerici già calcolati in app</strong> (medie, conteggi, confronti, tipi di allenamento) e, se li hai indicati, lo stato dei tuoi muscoli sulla mappa (fatica, indolenzimento, infortunio) per preparare il testo. Non partono tracciati GPS, foto né la cronologia grezza di Salute. Puoi revocare il consenso in qualsiasi momento.</p>
     <p>Questi riassunti sono trattati da:</p>
     <ul>
-      <li><strong>il nostro server</strong> (Google Firebase, regione Unione Europea), che inoltra la richiesta e conta le analisi usate: non conserva i riassunti né i testi generati;</li>
-      <li><strong>OpenAI</strong>, fornitore del modello di intelligenza artificiale, che genera il testo per nostro conto. Riceve solo il testo dei riassunti, senza identificativi dell’abbonamento o del dispositivo. Secondo le condizioni del suo servizio API, OpenAI non usa questi dati per addestrare i propri modelli e può conservarli per un periodo limitato (fino a 30 giorni) solo per prevenire abusi. OpenAI opera come responsabile del trattamento. I dati possono essere trattati fuori dallo Spazio Economico Europeo, anche negli Stati Uniti, sulla base di clausole contrattuali standard o di una decisione di adeguatezza.</li>
+      <li><strong>il nostro server</strong> (regione Unione Europea), che inoltra la richiesta e conta le analisi usate: non conserva i riassunti né i testi generati;</li>
+      <li><strong>un fornitore esterno di intelligenza artificiale</strong>, che genera il testo per nostro conto. Riceve solo il testo dei riassunti, senza identificativi dell’abbonamento o del dispositivo. Non usa questi dati per addestrare i propri modelli e può conservarli per un periodo limitato (fino a 30 giorni) solo per prevenire abusi. Opera come responsabile del trattamento. I dati possono essere trattati fuori dallo Spazio Economico Europeo, anche negli Stati Uniti, sulla base di clausole contrattuali standard o di una decisione di adeguatezza.</li>
     </ul>
     <p>Le letture generate restano salvate sul tuo iPhone e, se iCloud è attivo, nel tuo iCloud privato (vedi sotto).</p>
+    <p><strong>Alimentazione (stima dei pasti):</strong> quando chiedi la stima di un pasto, LifeNex invia solo quello che scegli tu in quel momento: la <strong>foto del piatto</strong>, la <strong>foto dell’etichetta</strong> oppure la <strong>descrizione</strong> che scrivi, insieme al tipo di pasto. La richiesta passa dal nostro server (regione Unione Europea), che conta le stime usate e non ne conserva il contenuto, e arriva a un <strong>fornitore esterno di intelligenza artificiale</strong> che, per nostro conto, riconosce gli alimenti e stima quantità e valori nutrizionali, alle stesse condizioni descritte sopra (niente addestramento, conservazione limitata solo per prevenire abusi, possibile trattamento fuori dallo Spazio Economico Europeo con le stesse garanzie). Le stime sono indicative e non sostituiscono il parere di un medico o di un nutrizionista. Puoi anche registrare i pasti a mano, senza inviare nulla.</p>
+    <p><strong>Codice a barre:</strong> l’app cerca il prodotto in un <strong>database pubblico di alimenti</strong>, inviando solo il numero del codice.</p>
+    <p>I pasti che registri, con le loro foto, restano sul tuo iPhone e, se iCloud è attivo, nel tuo iCloud privato.</p>
     <p><strong>Meteo (opzionale):</strong> solo se accendi la card Meteo in Oggi e consenti la posizione, l’app usa la tua <strong>posizione</strong>, solo mentre la usi, per mostrarti il nome del posto in cui sei, e ne invia ad Apple (servizio Apple Meteo, WeatherKit) una versione arrotondata a circa 1 km per avere il meteo della zona. Non la salviamo sul nostro server e non la colleghiamo a te; sul telefono resta solo l’ultimo meteo scaricato. Puoi spegnere la card o revocare la posizione in Impostazioni → Privacy → Localizzazione.</p>
-    <p><strong>Mappe e rilievo:</strong> per mostrare i percorsi l’app scarica le immagini della mappa da Apple Mappe e, nelle viste 3D, le quote del terreno della zona dal servizio pubblico Terrain Tiles (Amazon Web Services, AWS Open Data). Queste richieste indicano solo l’area di mappa da scaricare (riquadri di alcuni chilometri), non il tracciato GPS, i tempi o altri dati di Salute, e non sono collegate a te; come per qualsiasi sito web, il fornitore vede l’indirizzo IP della connessione. Le quote scaricate restano in cache sul tuo iPhone.</p>
-    <p><strong>iCloud (sincronizzazione tra i tuoi dispositivi):</strong> se iCloud è attivo, le letture AI salvate, i tuoi obiettivi, i valori che indichi sulla mappa dei muscoli (fatica, indolenzimento, infortunio) e alcune preferenze (zone cardiache, disposizione della dashboard, lingua, consenso alla lettura intelligente) vengono copiati nel <strong>tuo iCloud privato</strong>, così li ritrovi su iPhone e iPad con lo stesso Apple ID. Sono conservati da Apple nel tuo account: noi non possiamo leggerli. I dati di Salute non passano da qui: li sincronizza Apple Salute.</p>
+    <p><strong>Mappe e rilievo:</strong> per mostrare i percorsi l’app scarica le immagini della mappa da Apple Mappe e, nelle viste 3D, le quote del terreno della zona da un servizio pubblico di dati sul terreno. Queste richieste indicano solo l’area di mappa da scaricare (riquadri di alcuni chilometri), non il tracciato GPS, i tempi o altri dati di Salute, e non sono collegate a te; come per qualsiasi sito web, il fornitore vede l’indirizzo IP della connessione. Le quote scaricate restano in cache sul tuo iPhone.</p>
+    <p><strong>iCloud (sincronizzazione tra i tuoi dispositivi):</strong> se iCloud è attivo, le letture AI salvate, i pasti che registri con i preferiti e i tuoi alimenti, i tuoi obiettivi, i valori che indichi sulla mappa dei muscoli (fatica, indolenzimento, infortunio) e alcune preferenze (zone cardiache, disposizione della dashboard, lingua, consenso alla lettura intelligente) vengono copiati nel <strong>tuo iCloud privato</strong>, così li ritrovi su iPhone e iPad con lo stesso Apple ID. Sono conservati da Apple nel tuo account: noi non possiamo leggerli. I dati di Salute non passano da qui: li sincronizza Apple Salute.</p>
     <h2>Cosa non facciamo</h2>
     <ul><li>non vendiamo i tuoi dati</li><li>non usiamo i dati Salute per pubblicità o tracking tra app</li><li>non condividiamo dati sanitari con terze parti a scopo commerciale</li></ul>
     <h2>Conservazione e cancellazione</h2>
@@ -715,6 +718,7 @@ PRIVACY = {
     <p>Sul nostro server non ci sono <strong>dati di salute</strong>, a parte il numero totale di allenamenti importati da Salute, se da Salute arrivano misure (solo sì o no) e da quanti giorni hai dati e allenamenti in Salute (solo il numero di giorni), senza valori. Restano solo:</p>
     <ul>
       <li>i contatori delle analisi AI, legati all’abbonamento Apple;</li>
+      <li>i contatori dell’alimentazione (quante stime hai usato nel mese, mai foto, testi o valori dei pasti), legati al dispositivo o all’abbonamento;</li>
       <li>un identificativo casuale del dispositivo, il suo token per le notifiche e un’impronta non reversibile del codice che Apple assegna al download;</li>
       <li>dati tecnici del dispositivo: modello, versione di iOS e dell’app, paese dello store, se è abbinato un Apple Watch e i modelli degli orologi che registrano il battito in Salute (solo marca e modello, mai le misure);</li>
       <li>date di apertura, quante volte usi pagine, funzioni e grafici, anche per tipo di sport, solo il numero e mai i valori, e quali messaggi dell’app hai visto;</li>
@@ -726,13 +730,14 @@ PRIVACY = {
       <li><strong>Funzioni e abbonamento:</strong> il contratto con te.</li>
       <li><strong>Assistenza e statistiche d’uso:</strong> il nostro legittimo interesse a far funzionare e migliorare l’app; puoi opporti.</li>
       <li><strong>Analisi intelligente con AI:</strong> il tuo consenso esplicito, anche per i dati sulla salute, che puoi revocare in Preferenze.</li>
+      <li><strong>Stima dei pasti:</strong> il tuo consenso esplicito, che dai la prima volta che chiedi una stima e poi ogni volta che invii una foto o una descrizione.</li>
     </ul>
 
     <h2>I tuoi diritti</h2>
     <p>Puoi chiedere l’accesso ai tuoi dati, la rettifica, la cancellazione, la limitazione e la portabilità, opporti al trattamento e revocare il consenso, scrivendo a <a href="mailto:support@lifenex.it">support@lifenex.it</a>. Puoi anche fare reclamo al Garante per la protezione dei dati personali o all’autorità del tuo paese.</p>
 
     <h2>Permessi</h2>
-    <p>Puoi rifiutare o revocare i permessi Salute in qualsiasi momento. Senza permessi l’app funziona in modo limitato. La posizione si chiede solo per la card Meteo: senza, la card non compare.</p>
+    <p>Puoi rifiutare o revocare i permessi Salute in qualsiasi momento. Senza permessi l’app funziona in modo limitato. La posizione si chiede solo per la card Meteo: senza, la card non compare. La fotocamera si chiede solo quando fotografi un pasto, un’etichetta o un codice a barre: senza, puoi scegliere una foto dalla libreria o scrivere il pasto.</p>
     <h2>Minori</h2>
     <p>LifeNex non è destinata a bambini. Non raccogliamo consapevolmente dati di minori.</p>
     <h2>Abbonamenti</h2>
@@ -745,7 +750,7 @@ PRIVACY = {
     "en": {
         "title": "Privacy — LifeNex",
         "h1": "Privacy policy",
-        "meta": 'Controller: Stefano Toncelli · Contact: <a href="mailto:support@lifenex.it">support@lifenex.it</a><br>Last updated: 23 November 2026',
+        "meta": 'Controller: Stefano Toncelli · Contact: <a href="mailto:support@lifenex.it">support@lifenex.it</a><br>Last updated: 2 December 2026',
         "nav": "Privacy",
         "contact": "Contact",
         "back": "Back to home",
@@ -767,13 +772,16 @@ PRIVACY = {
     <p><strong>Optional AI analysis:</strong> only if you turn on the «Smart reading» consent in Settings and request a reading yourself (Generate / Update), LifeNex sends <strong>numeric summaries already computed in the app</strong> (averages, counts, comparisons, workout types) and, if you reported them, the state of your muscles on the map (fatigue, soreness, injury) to prepare the text. GPS tracks, photos and raw Health history are never sent. You can withdraw consent at any time.</p>
     <p>These summaries are processed by:</p>
     <ul>
-      <li><strong>our server</strong> (Google Firebase, European Union region), which forwards the request and counts the analyses used: it does not keep the summaries or the generated texts;</li>
-      <li><strong>OpenAI</strong>, the AI model provider, which generates the text on our behalf. It receives only the summary text, without subscription or device identifiers. Under its API terms, OpenAI does not use this data to train its models and may keep it for a limited time (up to 30 days) only to prevent abuse. OpenAI acts as a data processor. Data may be processed outside the European Economic Area, including in the United States, on the basis of standard contractual clauses or an adequacy decision.</li>
+      <li><strong>our server</strong> (European Union region), which forwards the request and counts the analyses used: it does not keep the summaries or the generated texts;</li>
+      <li><strong>an external artificial intelligence provider</strong>, which generates the text on our behalf. It receives only the summary text, without subscription or device identifiers. It does not use this data to train its models and may keep it for a limited time (up to 30 days) only to prevent abuse. It acts as a data processor. Data may be processed outside the European Economic Area, including in the United States, on the basis of standard contractual clauses or an adequacy decision.</li>
     </ul>
     <p>Generated readings stay saved on your iPhone and, if iCloud is on, in your private iCloud (see below).</p>
+    <p><strong>Nutrition (meal estimates):</strong> when you ask for a meal estimate, LifeNex sends only what you choose at that moment: the <strong>photo of your plate</strong>, the <strong>photo of the label</strong> or the <strong>description</strong> you write, together with the meal type. The request goes through our server (European Union region), which counts the estimates used and does not keep their content, to an <strong>external artificial intelligence provider</strong> that, on our behalf, recognises the foods and estimates quantities and nutritional values, under the same conditions described above (no training, limited retention only to prevent abuse, possible processing outside the European Economic Area with the same safeguards). Estimates are indicative and do not replace the advice of a doctor or a nutritionist. You can also log meals by hand, without sending anything.</p>
+    <p><strong>Barcode:</strong> the app looks up the product in a <strong>public food database</strong>, sending only the barcode number.</p>
+    <p>The meals you log, with their photos, stay on your iPhone and, if iCloud is on, in your private iCloud.</p>
     <p><strong>Weather (optional):</strong> only if you turn on the Weather card in Today and allow location, the app uses your <strong>location</strong>, only while you use it, to show the name of the place you’re in, and sends Apple (Apple Weather service, WeatherKit) a version rounded to about 1 km to get the weather for your area. We do not store it on our server or link it to you; the phone keeps only the last weather downloaded. You can turn the card off or revoke location in Settings → Privacy → Location Services.</p>
-    <p><strong>Maps and terrain:</strong> to show your routes the app downloads map imagery from Apple Maps and, in 3D views, terrain elevation for the area from the public Terrain Tiles service (Amazon Web Services, AWS Open Data). These requests only specify the map area to download (tiles a few kilometres wide), not your GPS track, times or any other Health data, and they are not linked to you; as with any website, the provider sees the IP address of the connection. Downloaded elevation data stays cached on your iPhone.</p>
-    <p><strong>iCloud (sync across your devices):</strong> if iCloud is on, saved AI readings, your goals, the values you report on the muscle map (fatigue, soreness, injury) and some preferences (heart rate zones, dashboard layout, language, smart reading consent) are copied to <strong>your private iCloud</strong>, so you find them on iPhone and iPad with the same Apple ID. They are stored by Apple in your account: we cannot read them. Health data does not go through here: Apple Health syncs it.</p>
+    <p><strong>Maps and terrain:</strong> to show your routes the app downloads map imagery from Apple Maps and, in 3D views, terrain elevation for the area from a public terrain data service. These requests only specify the map area to download (tiles a few kilometres wide), not your GPS track, times or any other Health data, and they are not linked to you; as with any website, the provider sees the IP address of the connection. Downloaded elevation data stays cached on your iPhone.</p>
+    <p><strong>iCloud (sync across your devices):</strong> if iCloud is on, saved AI readings, the meals you log with your favourites and your foods, your goals, the values you report on the muscle map (fatigue, soreness, injury) and some preferences (heart rate zones, dashboard layout, language, smart reading consent) are copied to <strong>your private iCloud</strong>, so you find them on iPhone and iPad with the same Apple ID. They are stored by Apple in your account: we cannot read them. Health data does not go through here: Apple Health syncs it.</p>
     <h2>What we do not do</h2>
     <ul><li>we do not sell your data</li><li>we do not use Health data for advertising or cross-app tracking</li><li>we do not share health data with third parties for commercial purposes</li></ul>
     <h2>Retention and deletion</h2>
@@ -781,6 +789,7 @@ PRIVACY = {
     <p>Our server holds no <strong>health data</strong>, apart from the total number of workouts imported from Health, whether any measurements arrive from Health (yes or no only) and for how many days you have had data and workouts in Health (the number of days only), with no values. It keeps only:</p>
     <ul>
       <li>AI analysis counters, linked to the Apple subscription;</li>
+      <li>nutrition counters (how many estimates you used this month, never photos, texts or meal values), linked to the device or the subscription;</li>
       <li>a random device identifier, its notification token and an irreversible fingerprint of the code Apple assigns to the download;</li>
       <li>technical device data: model, iOS and app version, store country, whether an Apple Watch is paired and the models of the watches that record heart rate in Health (make and model only, never the readings);</li>
       <li>opening dates, how many times you use pages, features and charts, also by type of sport, the number only and never the values, and which app messages you saw;</li>
@@ -792,13 +801,14 @@ PRIVACY = {
       <li><strong>Features and subscription:</strong> our contract with you.</li>
       <li><strong>Support and usage statistics:</strong> our legitimate interest in running and improving the app; you can object.</li>
       <li><strong>Smart analysis with AI:</strong> your explicit consent, including for health-related data, which you can withdraw in Settings.</li>
+      <li><strong>Meal estimates:</strong> your explicit consent, given the first time you ask for an estimate and then each time you send a photo or a description.</li>
     </ul>
 
     <h2>Your rights</h2>
     <p>You can request access to your data, rectification, erasure, restriction and portability, object to processing and withdraw consent, by writing to <a href="mailto:support@lifenex.it">support@lifenex.it</a>. You can also lodge a complaint with the Italian Data Protection Authority (Garante) or the authority in your country.</p>
 
     <h2>Permissions</h2>
-    <p>You can refuse or revoke Health permissions at any time. Without permissions the app works in a limited way. Location is requested only for the Weather card: without it, the card is not shown.</p>
+    <p>You can refuse or revoke Health permissions at any time. Without permissions the app works in a limited way. Location is requested only for the Weather card: without it, the card is not shown. The camera is requested only when you photograph a meal, a label or a barcode: without it, you can pick a photo from your library or type the meal.</p>
     <h2>Children</h2>
     <p>LifeNex is not intended for children. We do not knowingly collect data from minors.</p>
     <h2>Subscriptions</h2>
@@ -811,7 +821,7 @@ PRIVACY = {
     "fr": {
         "title": "Confidentialité — LifeNex",
         "h1": "Politique de confidentialité",
-        "meta": 'Responsable : Stefano Toncelli · Contact : <a href="mailto:support@lifenex.it">support@lifenex.it</a><br>Dernière mise à jour : 23 novembre 2026',
+        "meta": 'Responsable : Stefano Toncelli · Contact : <a href="mailto:support@lifenex.it">support@lifenex.it</a><br>Dernière mise à jour : 2 décembre 2026',
         "nav": "Confidentialité",
         "contact": "Contact",
         "back": "Retour à l’accueil",
@@ -833,13 +843,16 @@ PRIVACY = {
     <p><strong>Analyse par IA (facultative) :</strong> uniquement si vous activez le consentement « Lecture intelligente » dans Préférences et demandez vous-même une lecture (Générer / Mettre à jour), LifeNex envoie des <strong>résumés chiffrés déjà calculés dans l’app</strong> (moyennes, comptages, comparaisons, types de séances) et, si vous les avez indiqués, l’état de vos muscles sur la carte (fatigue, courbatures, blessure) pour préparer le texte. Aucun tracé GPS, aucune photo ni l’historique brut de Santé ne sont envoyés. Vous pouvez retirer votre consentement à tout moment.</p>
     <p>Ces résumés sont traités par :</p>
     <ul>
-      <li><strong>notre serveur</strong> (Google Firebase, région Union européenne), qui transmet la demande et compte les analyses utilisées : il ne conserve ni les résumés ni les textes générés ;</li>
-      <li><strong>OpenAI</strong>, fournisseur du modèle d’intelligence artificielle, qui génère le texte pour notre compte. Il reçoit uniquement le texte des résumés, sans identifiant d’abonnement ni d’appareil. Selon les conditions de son service API, OpenAI n’utilise pas ces données pour entraîner ses modèles et peut les conserver pendant une durée limitée (jusqu’à 30 jours) uniquement pour prévenir les abus. OpenAI agit en tant que sous-traitant. Les données peuvent être traitées en dehors de l’Espace économique européen, y compris aux États-Unis, sur la base de clauses contractuelles types ou d’une décision d’adéquation.</li>
+      <li><strong>notre serveur</strong> (région Union européenne), qui transmet la demande et compte les analyses utilisées : il ne conserve ni les résumés ni les textes générés ;</li>
+      <li><strong>un fournisseur externe d’intelligence artificielle</strong>, qui génère le texte pour notre compte. Il reçoit uniquement le texte des résumés, sans identifiant d’abonnement ni d’appareil. Il n’utilise pas ces données pour entraîner ses modèles et peut les conserver pendant une durée limitée (jusqu’à 30 jours) uniquement pour prévenir les abus. Il agit en tant que sous-traitant. Les données peuvent être traitées en dehors de l’Espace économique européen, y compris aux États-Unis, sur la base de clauses contractuelles types ou d’une décision d’adéquation.</li>
     </ul>
     <p>Les lectures générées restent enregistrées sur votre iPhone et, si iCloud est activé, dans votre iCloud privé (voir ci-dessous).</p>
+    <p><strong>Alimentation (estimation des repas) :</strong> quand vous demandez l’estimation d’un repas, LifeNex envoie uniquement ce que vous choisissez à ce moment-là : la <strong>photo de l’assiette</strong>, la <strong>photo de l’étiquette</strong> ou la <strong>description</strong> que vous écrivez, avec le type de repas. La demande passe par notre serveur (région Union européenne), qui compte les estimations utilisées sans en conserver le contenu, et arrive à un <strong>fournisseur externe d’intelligence artificielle</strong> qui, pour notre compte, reconnaît les aliments et estime les quantités et les valeurs nutritionnelles, aux mêmes conditions que ci-dessus (pas d’entraînement, conservation limitée uniquement pour prévenir les abus, traitement possible en dehors de l’Espace économique européen avec les mêmes garanties). Les estimations sont indicatives et ne remplacent pas l’avis d’un médecin ou d’un nutritionniste. Vous pouvez aussi saisir vos repas à la main, sans rien envoyer.</p>
+    <p><strong>Code-barres :</strong> l’app recherche le produit dans une <strong>base de données publique d’aliments</strong>, en envoyant uniquement le numéro du code.</p>
+    <p>Les repas que vous enregistrez, avec leurs photos, restent sur votre iPhone et, si iCloud est activé, dans votre iCloud privé.</p>
     <p><strong>Météo (facultatif) :</strong> uniquement si vous activez la carte Météo dans Aujourd’hui et autorisez la localisation, l’app utilise votre <strong>position</strong>, seulement pendant l’utilisation, pour afficher le nom du lieu où vous êtes, et envoie à Apple (service Météo d’Apple, WeatherKit) une version arrondie à environ 1 km pour obtenir la météo de votre zone. Nous ne la conservons pas sur notre serveur et ne la relions pas à vous ; le téléphone garde seulement la dernière météo téléchargée. Vous pouvez désactiver la carte ou retirer la localisation dans Réglages → Confidentialité → Service de localisation.</p>
-    <p><strong>Cartes et relief :</strong> pour afficher vos parcours, l’app télécharge les images de carte depuis Plans d’Apple et, dans les vues 3D, l’altitude du terrain de la zone depuis le service public Terrain Tiles (Amazon Web Services, AWS Open Data). Ces requêtes indiquent uniquement la zone de carte à télécharger (des tuiles de quelques kilomètres), pas votre tracé GPS, vos horaires ni d’autres données Santé, et ne sont pas liées à vous ; comme pour tout site web, le fournisseur voit l’adresse IP de la connexion. Les altitudes téléchargées restent en cache sur votre iPhone.</p>
-    <p><strong>iCloud (synchronisation entre vos appareils) :</strong> si iCloud est activé, les lectures IA enregistrées, vos objectifs, les valeurs indiquées sur la carte des muscles (fatigue, courbatures, blessure) et certaines préférences (zones cardiaques, disposition du tableau de bord, langue, consentement à la lecture intelligente) sont copiés dans <strong>votre iCloud privé</strong>, pour les retrouver sur iPhone et iPad avec le même identifiant Apple. Ils sont conservés par Apple dans votre compte : nous ne pouvons pas les lire. Les données Santé ne passent pas par ici : Apple Santé les synchronise.</p>
+    <p><strong>Cartes et relief :</strong> pour afficher vos parcours, l’app télécharge les images de carte depuis Plans d’Apple et, dans les vues 3D, l’altitude du terrain de la zone depuis un service public de données de terrain. Ces requêtes indiquent uniquement la zone de carte à télécharger (des tuiles de quelques kilomètres), pas votre tracé GPS, vos horaires ni d’autres données Santé, et ne sont pas liées à vous ; comme pour tout site web, le fournisseur voit l’adresse IP de la connexion. Les altitudes téléchargées restent en cache sur votre iPhone.</p>
+    <p><strong>iCloud (synchronisation entre vos appareils) :</strong> si iCloud est activé, les lectures IA enregistrées, les repas que vous enregistrez avec vos favoris et vos aliments, vos objectifs, les valeurs indiquées sur la carte des muscles (fatigue, courbatures, blessure) et certaines préférences (zones cardiaques, disposition du tableau de bord, langue, consentement à la lecture intelligente) sont copiés dans <strong>votre iCloud privé</strong>, pour les retrouver sur iPhone et iPad avec le même identifiant Apple. Ils sont conservés par Apple dans votre compte : nous ne pouvons pas les lire. Les données Santé ne passent pas par ici : Apple Santé les synchronise.</p>
     <h2>Ce que nous ne faisons pas</h2>
     <ul><li>nous ne vendons pas vos données</li><li>nous n’utilisons pas les données Santé pour la publicité ou le suivi entre apps</li><li>nous ne partageons pas de données de santé avec des tiers à des fins commerciales</li></ul>
     <h2>Conservation et suppression</h2>
@@ -847,6 +860,7 @@ PRIVACY = {
     <p>Notre serveur ne contient aucune <strong>donnée de santé</strong>, à part le nombre total d’entraînements importés depuis Santé, le fait que des mesures arrivent de Santé (oui ou non seulement) et depuis combien de jours tu as des données et des séances dans Santé (le nombre de jours seulement), sans valeurs. Il conserve uniquement :</p>
     <ul>
       <li>les compteurs d’analyses IA, liés à l’abonnement Apple ;</li>
+      <li>les compteurs de l’alimentation (combien d’estimations vous avez utilisées dans le mois, jamais de photos, de textes ni de valeurs des repas), liés à l’appareil ou à l’abonnement ;</li>
       <li>un identifiant aléatoire de l’appareil, son jeton de notifications et une empreinte irréversible du code qu’Apple attribue au téléchargement ;</li>
       <li>des données techniques de l’appareil : modèle, version d’iOS et de l’app, pays de l’App Store, présence d’une Apple Watch jumelée et modèles des montres qui enregistrent la fréquence cardiaque dans Santé (marque et modèle uniquement, jamais les mesures) ;</li>
       <li>les dates d’ouverture, le nombre d’utilisations des pages, fonctions et graphiques, y compris par type de sport, uniquement le nombre et jamais les valeurs, et les messages de l’app que vous avez vus ;</li>
@@ -858,13 +872,14 @@ PRIVACY = {
       <li><strong>Fonctions et abonnement :</strong> le contrat avec vous.</li>
       <li><strong>Assistance et statistiques d’utilisation :</strong> notre intérêt légitime à faire fonctionner et améliorer l’app ; vous pouvez vous y opposer.</li>
       <li><strong>Analyse intelligente avec IA :</strong> votre consentement explicite, y compris pour les données de santé, que vous pouvez retirer dans les Préférences.</li>
+      <li><strong>Estimation des repas :</strong> votre consentement explicite, donné la première fois que vous demandez une estimation, puis à chaque envoi d’une photo ou d’une description.</li>
     </ul>
 
     <h2>Vos droits</h2>
     <p>Vous pouvez demander l’accès à vos données, leur rectification, leur effacement, leur limitation et leur portabilité, vous opposer au traitement et retirer votre consentement, en écrivant à <a href="mailto:support@lifenex.it">support@lifenex.it</a>. Vous pouvez aussi introduire une réclamation auprès de l’autorité italienne de protection des données (Garante) ou de celle de votre pays.</p>
 
     <h2>Autorisations</h2>
-    <p>Vous pouvez refuser ou révoquer les autorisations Santé à tout moment. Sans autorisations, l’app fonctionne de façon limitée. La localisation n’est demandée que pour la carte Météo : sans elle, la carte ne s’affiche pas.</p>
+    <p>Vous pouvez refuser ou révoquer les autorisations Santé à tout moment. Sans autorisations, l’app fonctionne de façon limitée. La localisation n’est demandée que pour la carte Météo : sans elle, la carte ne s’affiche pas. L’appareil photo n’est demandé que lorsque vous photographiez un repas, une étiquette ou un code-barres : sans lui, vous pouvez choisir une photo dans votre bibliothèque ou écrire le repas.</p>
     <h2>Mineurs</h2>
     <p>LifeNex n’est pas destinée aux enfants. Nous ne collectons pas sciemment de données de mineurs.</p>
     <h2>Abonnements</h2>
@@ -877,7 +892,7 @@ PRIVACY = {
     "de": {
         "title": "Datenschutz — LifeNex",
         "h1": "Datenschutzerklärung",
-        "meta": 'Verantwortlich: Stefano Toncelli · Kontakt: <a href="mailto:support@lifenex.it">support@lifenex.it</a><br>Stand: 23. November 2026',
+        "meta": 'Verantwortlich: Stefano Toncelli · Kontakt: <a href="mailto:support@lifenex.it">support@lifenex.it</a><br>Stand: 2. Dezember 2026',
         "nav": "Datenschutz",
         "contact": "Kontakt",
         "back": "Zur Startseite",
@@ -899,13 +914,16 @@ PRIVACY = {
     <p><strong>KI-Analyse (optional):</strong> nur wenn du in den Einstellungen die Einwilligung «Intelligente Lesung» aktivierst und selbst eine Auswertung anforderst (Erstellen / Aktualisieren), sendet LifeNex <strong>bereits in der App berechnete Zahlenzusammenfassungen</strong> (Mittelwerte, Zählungen, Vergleiche, Trainingsarten) und, falls du ihn angegeben hast, den Zustand deiner Muskeln auf der Karte (Ermüdung, Muskelkater, Verletzung), um den Text zu erstellen. GPS-Routen, Fotos und der Health-Rohverlauf werden nie gesendet. Du kannst die Einwilligung jederzeit widerrufen.</p>
     <p>Diese Zusammenfassungen werden verarbeitet von:</p>
     <ul>
-      <li><strong>unserem Server</strong> (Google Firebase, Region Europäische Union), der die Anfrage weiterleitet und die genutzten Analysen zählt: Er speichert weder die Zusammenfassungen noch die erzeugten Texte;</li>
-      <li><strong>OpenAI</strong>, dem Anbieter des KI-Modells, der den Text in unserem Auftrag erzeugt. OpenAI erhält nur den Text der Zusammenfassungen, ohne Abo- oder Gerätekennungen. Laut den Bedingungen seines API-Dienstes nutzt OpenAI diese Daten nicht zum Training seiner Modelle und kann sie für begrenzte Zeit (bis zu 30 Tage) ausschließlich zur Missbrauchsverhinderung aufbewahren. OpenAI handelt als Auftragsverarbeiter. Die Daten können außerhalb des Europäischen Wirtschaftsraums verarbeitet werden, auch in den USA, auf Grundlage von Standardvertragsklauseln oder eines Angemessenheitsbeschlusses.</li>
+      <li><strong>unserem Server</strong> (Region Europäische Union), der die Anfrage weiterleitet und die genutzten Analysen zählt: Er speichert weder die Zusammenfassungen noch die erzeugten Texte;</li>
+      <li><strong>einem externen Anbieter künstlicher Intelligenz</strong>, der den Text in unserem Auftrag erzeugt. Er erhält nur den Text der Zusammenfassungen, ohne Abo- oder Gerätekennungen. Er nutzt diese Daten nicht zum Training seiner Modelle und kann sie für begrenzte Zeit (bis zu 30 Tage) ausschließlich zur Missbrauchsverhinderung aufbewahren. Er handelt als Auftragsverarbeiter. Die Daten können außerhalb des Europäischen Wirtschaftsraums verarbeitet werden, auch in den USA, auf Grundlage von Standardvertragsklauseln oder eines Angemessenheitsbeschlusses.</li>
     </ul>
     <p>Erzeugte Auswertungen bleiben auf deinem iPhone gespeichert und, wenn iCloud aktiv ist, in deiner privaten iCloud (siehe unten).</p>
+    <p><strong>Ernährung (Schätzung von Mahlzeiten):</strong> Wenn du eine Mahlzeit schätzen lässt, sendet LifeNex nur das, was du in diesem Moment auswählst: das <strong>Foto deines Tellers</strong>, das <strong>Foto des Etiketts</strong> oder die <strong>Beschreibung</strong>, die du schreibst, zusammen mit der Art der Mahlzeit. Die Anfrage läuft über unseren Server (Region Europäische Union), der die genutzten Schätzungen zählt und ihren Inhalt nicht speichert, zu einem <strong>externen Anbieter künstlicher Intelligenz</strong>, der in unserem Auftrag die Lebensmittel erkennt und Mengen und Nährwerte schätzt, zu denselben Bedingungen wie oben (kein Training, begrenzte Aufbewahrung nur zur Missbrauchsverhinderung, mögliche Verarbeitung außerhalb des Europäischen Wirtschaftsraums mit denselben Garantien). Die Schätzungen sind Richtwerte und ersetzen nicht den Rat einer Ärztin, eines Arztes oder einer Ernährungsfachkraft. Du kannst Mahlzeiten auch von Hand eintragen, ohne etwas zu senden.</p>
+    <p><strong>Barcode:</strong> Die App sucht das Produkt in einer <strong>öffentlichen Lebensmitteldatenbank</strong> und sendet dabei nur die Nummer des Codes.</p>
+    <p>Die Mahlzeiten, die du einträgst, bleiben mit ihren Fotos auf deinem iPhone und, wenn iCloud aktiv ist, in deiner privaten iCloud.</p>
     <p><strong>Wetter (optional):</strong> Nur wenn du die Wetter-Karte in Heute einschaltest und den Standort erlaubst, verwendet die App deinen <strong>Standort</strong>, nur während der Nutzung, um den Namen deines Ortes anzuzeigen, und sendet Apple (Apple Wetter, WeatherKit) eine auf etwa 1 km gerundete Version, um das Wetter deiner Umgebung zu erhalten. Wir speichern ihn nicht auf unserem Server und verknüpfen ihn nicht mit dir; auf dem Telefon bleibt nur das zuletzt geladene Wetter. Du kannst die Karte ausschalten oder den Standort unter Einstellungen → Datenschutz → Ortungsdienste widerrufen.</p>
-    <p><strong>Karten und Gelände:</strong> Um deine Routen anzuzeigen, lädt die App Kartenbilder von Apple Karten und in den 3D-Ansichten Geländehöhen der Umgebung vom öffentlichen Dienst Terrain Tiles (Amazon Web Services, AWS Open Data). Diese Anfragen enthalten nur den zu ladenden Kartenbereich (Kacheln von einigen Kilometern), nicht deine GPS-Route, Zeiten oder andere Health-Daten, und sind nicht mit dir verknüpft; wie bei jeder Website sieht der Anbieter die IP-Adresse der Verbindung. Die geladenen Höhendaten bleiben im Cache auf deinem iPhone.</p>
-    <p><strong>iCloud (Synchronisierung zwischen deinen Geräten):</strong> Wenn iCloud aktiv ist, werden gespeicherte KI-Auswertungen, deine Ziele, die auf der Muskelkarte angegebenen Werte (Ermüdung, Muskelkater, Verletzung) und einige Einstellungen (Herzfrequenzzonen, Dashboard-Anordnung, Sprache, Einwilligung zur intelligenten Lesung) in <strong>deine private iCloud</strong> kopiert, damit du sie auf iPhone und iPad mit derselben Apple-ID wiederfindest. Apple speichert sie in deinem Konto: Wir können sie nicht lesen. Health-Daten laufen nicht darüber: Die synchronisiert Apple Health.</p>
+    <p><strong>Karten und Gelände:</strong> Um deine Routen anzuzeigen, lädt die App Kartenbilder von Apple Karten und in den 3D-Ansichten Geländehöhen der Umgebung von einem öffentlichen Dienst für Geländedaten. Diese Anfragen enthalten nur den zu ladenden Kartenbereich (Kacheln von einigen Kilometern), nicht deine GPS-Route, Zeiten oder andere Health-Daten, und sind nicht mit dir verknüpft; wie bei jeder Website sieht der Anbieter die IP-Adresse der Verbindung. Die geladenen Höhendaten bleiben im Cache auf deinem iPhone.</p>
+    <p><strong>iCloud (Synchronisierung zwischen deinen Geräten):</strong> Wenn iCloud aktiv ist, werden gespeicherte KI-Auswertungen, die Mahlzeiten, die du einträgst, mit deinen Favoriten und deinen Lebensmitteln, deine Ziele, die auf der Muskelkarte angegebenen Werte (Ermüdung, Muskelkater, Verletzung) und einige Einstellungen (Herzfrequenzzonen, Dashboard-Anordnung, Sprache, Einwilligung zur intelligenten Lesung) in <strong>deine private iCloud</strong> kopiert, damit du sie auf iPhone und iPad mit derselben Apple-ID wiederfindest. Apple speichert sie in deinem Konto: Wir können sie nicht lesen. Health-Daten laufen nicht darüber: Die synchronisiert Apple Health.</p>
     <h2>Was wir nicht tun</h2>
     <ul><li>wir verkaufen deine Daten nicht</li><li>wir nutzen Health-Daten nicht für Werbung oder App-übergreifendes Tracking</li><li>wir geben Gesundheitsdaten nicht zu kommerziellen Zwecken an Dritte weiter</li></ul>
     <h2>Speicherung und Löschung</h2>
@@ -913,6 +931,7 @@ PRIVACY = {
     <p>Auf unserem Server liegen keine <strong>Gesundheitsdaten</strong>, abgesehen von der Gesamtzahl der aus Health importierten Trainings, davon, ob Messwerte aus Health ankommen (nur ja oder nein), und seit wie vielen Tagen du Daten und Trainings in Health hast (nur die Anzahl der Tage), ohne Werte. Gespeichert werden nur:</p>
     <ul>
       <li>die Zähler der KI-Analysen, verknüpft mit dem Apple-Abo;</li>
+      <li>die Zähler der Ernährung (wie viele Schätzungen du im Monat genutzt hast, nie Fotos, Texte oder Werte der Mahlzeiten), verknüpft mit dem Gerät oder dem Abo;</li>
       <li>eine zufällige Gerätekennung, sein Token für Mitteilungen und ein nicht umkehrbarer Fingerabdruck des Codes, den Apple dem Download zuweist;</li>
       <li>technische Gerätedaten: Modell, iOS- und App-Version, App-Store-Land, ob eine Apple Watch gekoppelt ist, und die Modelle der Uhren, die die Herzfrequenz in Health aufzeichnen (nur Marke und Modell, nie die Messwerte);</li>
       <li>Öffnungsdaten, wie oft du Seiten, Funktionen und Diagramme nutzt, auch nach Sportart, nur die Anzahl und nie die Werte, und welche App-Mitteilungen du gesehen hast;</li>
@@ -924,13 +943,14 @@ PRIVACY = {
       <li><strong>Funktionen und Abo:</strong> der Vertrag mit dir.</li>
       <li><strong>Support und Nutzungsstatistik:</strong> unser berechtigtes Interesse, die App zu betreiben und zu verbessern; du kannst widersprechen.</li>
       <li><strong>Intelligente Analyse mit KI:</strong> deine ausdrückliche Einwilligung, auch für Gesundheitsdaten, die du in den Einstellungen widerrufen kannst.</li>
+      <li><strong>Schätzung von Mahlzeiten:</strong> deine ausdrückliche Einwilligung, die du beim ersten Mal gibst, wenn du eine Schätzung anforderst, und danach jedes Mal, wenn du ein Foto oder eine Beschreibung sendest.</li>
     </ul>
 
     <h2>Deine Rechte</h2>
     <p>Du kannst Auskunft über deine Daten, Berichtigung, Löschung, Einschränkung und Übertragbarkeit verlangen, der Verarbeitung widersprechen und deine Einwilligung widerrufen, indem du an <a href="mailto:support@lifenex.it">support@lifenex.it</a> schreibst. Du kannst dich auch bei der italienischen Datenschutzbehörde (Garante) oder der Behörde deines Landes beschweren.</p>
 
     <h2>Berechtigungen</h2>
-    <p>Du kannst Health-Berechtigungen jederzeit verweigern oder widerrufen. Ohne Berechtigungen funktioniert die App nur eingeschränkt. Der Standort wird nur für die Wetter-Karte abgefragt: Ohne ihn erscheint die Karte nicht.</p>
+    <p>Du kannst Health-Berechtigungen jederzeit verweigern oder widerrufen. Ohne Berechtigungen funktioniert die App nur eingeschränkt. Der Standort wird nur für die Wetter-Karte abgefragt: Ohne ihn erscheint die Karte nicht. Die Kamera wird nur abgefragt, wenn du eine Mahlzeit, ein Etikett oder einen Barcode fotografierst: Ohne sie kannst du ein Foto aus deiner Mediathek wählen oder die Mahlzeit eintippen.</p>
     <h2>Kinder</h2>
     <p>LifeNex ist nicht für Kinder bestimmt. Wir erheben nicht wissentlich Daten von Minderjährigen.</p>
     <h2>Abonnements</h2>
@@ -943,7 +963,7 @@ PRIVACY = {
     "es": {
         "title": "Privacidad — LifeNex",
         "h1": "Política de privacidad",
-        "meta": 'Responsable: Stefano Toncelli · Contacto: <a href="mailto:support@lifenex.it">support@lifenex.it</a><br>Última actualización: 23 de noviembre de 2026',
+        "meta": 'Responsable: Stefano Toncelli · Contacto: <a href="mailto:support@lifenex.it">support@lifenex.it</a><br>Última actualización: 2 de diciembre de 2026',
         "nav": "Privacidad",
         "contact": "Contacto",
         "back": "Volver al inicio",
@@ -965,13 +985,16 @@ PRIVACY = {
     <p><strong>Análisis con IA (opcional):</strong> solo si activas el consentimiento «Lectura inteligente» en Preferencias y pides tú una lectura (Generar / Actualizar), LifeNex envía <strong>resúmenes numéricos ya calculados en la app</strong> (medias, recuentos, comparaciones, tipos de entrenamiento) y, si lo has indicado, el estado de tus músculos en el mapa (fatiga, agujetas, lesión) para preparar el texto. Nunca se envían rutas GPS, fotos ni el historial en bruto de Salud. Puedes retirar el consentimiento en cualquier momento.</p>
     <p>Estos resúmenes los tratan:</p>
     <ul>
-      <li><strong>nuestro servidor</strong> (Google Firebase, región de la Unión Europea), que reenvía la petición y cuenta los análisis usados: no guarda los resúmenes ni los textos generados;</li>
-      <li><strong>OpenAI</strong>, proveedor del modelo de inteligencia artificial, que genera el texto por cuenta nuestra. Recibe solo el texto de los resúmenes, sin identificadores de la suscripción ni del dispositivo. Según las condiciones de su servicio API, OpenAI no usa estos datos para entrenar sus modelos y puede conservarlos durante un tiempo limitado (hasta 30 días) solo para prevenir abusos. OpenAI actúa como encargado del tratamiento. Los datos pueden tratarse fuera del Espacio Económico Europeo, también en Estados Unidos, sobre la base de cláusulas contractuales tipo o de una decisión de adecuación.</li>
+      <li><strong>nuestro servidor</strong> (región de la Unión Europea), que reenvía la petición y cuenta los análisis usados: no guarda los resúmenes ni los textos generados;</li>
+      <li><strong>un proveedor externo de inteligencia artificial</strong>, que genera el texto por cuenta nuestra. Recibe solo el texto de los resúmenes, sin identificadores de la suscripción ni del dispositivo. No usa estos datos para entrenar sus modelos y puede conservarlos durante un tiempo limitado (hasta 30 días) solo para prevenir abusos. Actúa como encargado del tratamiento. Los datos pueden tratarse fuera del Espacio Económico Europeo, también en Estados Unidos, sobre la base de cláusulas contractuales tipo o de una decisión de adecuación.</li>
     </ul>
     <p>Las lecturas generadas se quedan guardadas en tu iPhone y, si iCloud está activado, en tu iCloud privado (ver más abajo).</p>
+    <p><strong>Alimentación (estimación de comidas):</strong> cuando pides la estimación de una comida, LifeNex envía solo lo que eliges en ese momento: la <strong>foto del plato</strong>, la <strong>foto de la etiqueta</strong> o la <strong>descripción</strong> que escribes, junto con el tipo de comida. La petición pasa por nuestro servidor (región de la Unión Europea), que cuenta las estimaciones usadas y no guarda su contenido, y llega a un <strong>proveedor externo de inteligencia artificial</strong> que, por cuenta nuestra, reconoce los alimentos y estima cantidades y valores nutricionales, en las mismas condiciones descritas arriba (sin entrenamiento, conservación limitada solo para prevenir abusos, posible tratamiento fuera del Espacio Económico Europeo con las mismas garantías). Las estimaciones son orientativas y no sustituyen el consejo de un médico o de un nutricionista. También puedes registrar las comidas a mano, sin enviar nada.</p>
+    <p><strong>Código de barras:</strong> la app busca el producto en una <strong>base de datos pública de alimentos</strong>, enviando solo el número del código.</p>
+    <p>Las comidas que registras, con sus fotos, se quedan en tu iPhone y, si iCloud está activado, en tu iCloud privado.</p>
     <p><strong>Tiempo (opcional):</strong> solo si activas la tarjeta Tiempo en Hoy y permites la ubicación, la app usa tu <strong>ubicación</strong>, solo mientras la usas, para mostrarte el nombre del lugar donde estás, y envía a Apple (servicio Tiempo de Apple, WeatherKit) una versión redondeada a 1 km aproximadamente para obtener el tiempo de tu zona. No la guardamos en nuestro servidor ni la vinculamos contigo; en el teléfono queda solo el último tiempo descargado. Puedes desactivar la tarjeta o retirar la ubicación en Ajustes → Privacidad → Localización.</p>
-    <p><strong>Mapas y relieve:</strong> para mostrar tus rutas, la app descarga las imágenes del mapa de Apple Mapas y, en las vistas 3D, la altitud del terreno de la zona del servicio público Terrain Tiles (Amazon Web Services, AWS Open Data). Estas peticiones indican solo la zona del mapa que se descarga (cuadros de unos kilómetros), no tu ruta GPS, tus horarios ni otros datos de Salud, y no están vinculadas contigo; como en cualquier web, el proveedor ve la dirección IP de la conexión. Las altitudes descargadas quedan en caché en tu iPhone.</p>
-    <p><strong>iCloud (sincronización entre tus dispositivos):</strong> si iCloud está activado, las lecturas de IA guardadas, tus objetivos, los valores que indicas en el mapa de los músculos (fatiga, agujetas, lesión) y algunas preferencias (zonas de frecuencia cardiaca, disposición del panel, idioma, consentimiento a la lectura inteligente) se copian en <strong>tu iCloud privado</strong>, para que los encuentres en iPhone y iPad con el mismo Apple ID. Apple los guarda en tu cuenta: nosotros no podemos leerlos. Los datos de Salud no pasan por aquí: los sincroniza Apple Salud.</p>
+    <p><strong>Mapas y relieve:</strong> para mostrar tus rutas, la app descarga las imágenes del mapa de Apple Mapas y, en las vistas 3D, la altitud del terreno de la zona de un servicio público de datos del terreno. Estas peticiones indican solo la zona del mapa que se descarga (cuadros de unos kilómetros), no tu ruta GPS, tus horarios ni otros datos de Salud, y no están vinculadas contigo; como en cualquier web, el proveedor ve la dirección IP de la conexión. Las altitudes descargadas quedan en caché en tu iPhone.</p>
+    <p><strong>iCloud (sincronización entre tus dispositivos):</strong> si iCloud está activado, las lecturas de IA guardadas, las comidas que registras con tus favoritos y tus alimentos, tus objetivos, los valores que indicas en el mapa de los músculos (fatiga, agujetas, lesión) y algunas preferencias (zonas de frecuencia cardiaca, disposición del panel, idioma, consentimiento a la lectura inteligente) se copian en <strong>tu iCloud privado</strong>, para que los encuentres en iPhone y iPad con el mismo Apple ID. Apple los guarda en tu cuenta: nosotros no podemos leerlos. Los datos de Salud no pasan por aquí: los sincroniza Apple Salud.</p>
     <h2>Lo que no hacemos</h2>
     <ul><li>no vendemos tus datos</li><li>no usamos los datos de Salud para publicidad ni para seguimiento entre apps</li><li>no compartimos datos de salud con terceros con fines comerciales</li></ul>
     <h2>Conservación y eliminación</h2>
@@ -979,6 +1002,7 @@ PRIVACY = {
     <p>En nuestro servidor no hay <strong>datos de salud</strong>, salvo el número total de entrenamientos importados de Salud, si llegan mediciones de Salud (solo sí o no) y desde cuántos días tienes datos y entrenamientos en Salud (solo el número de días), sin valores. Solo se guardan:</p>
     <ul>
       <li>los contadores de análisis de IA, vinculados a la suscripción de Apple;</li>
+      <li>los contadores de la alimentación (cuántas estimaciones has usado en el mes, nunca fotos, textos ni valores de las comidas), vinculados al dispositivo o a la suscripción;</li>
       <li>un identificador aleatorio del dispositivo, su token de notificaciones y una huella no reversible del código que Apple asigna a la descarga;</li>
       <li>datos técnicos del dispositivo: modelo, versión de iOS y de la app, país de la tienda, si hay un Apple Watch enlazado y los modelos de los relojes que registran la frecuencia cardíaca en Salud (solo marca y modelo, nunca las mediciones);</li>
       <li>fechas de apertura, cuántas veces usas páginas, funciones y gráficos, también por tipo de deporte, solo el número y nunca los valores, y qué mensajes de la app has visto;</li>
@@ -990,13 +1014,14 @@ PRIVACY = {
       <li><strong>Funciones y suscripción:</strong> el contrato contigo.</li>
       <li><strong>Asistencia y estadísticas de uso:</strong> nuestro interés legítimo en hacer funcionar y mejorar la app; puedes oponerte.</li>
       <li><strong>Análisis inteligente con IA:</strong> tu consentimiento explícito, también para los datos de salud, que puedes retirar en Preferencias.</li>
+      <li><strong>Estimación de comidas:</strong> tu consentimiento explícito, que das la primera vez que pides una estimación y luego cada vez que envías una foto o una descripción.</li>
     </ul>
 
     <h2>Tus derechos</h2>
     <p>Puedes pedir el acceso a tus datos, su rectificación, supresión, limitación y portabilidad, oponerte al tratamiento y retirar el consentimiento escribiendo a <a href="mailto:support@lifenex.it">support@lifenex.it</a>. También puedes presentar una reclamación ante la autoridad italiana de protección de datos (Garante) o ante la de tu país, como la Agencia Española de Protección de Datos.</p>
 
     <h2>Permisos</h2>
-    <p>Puedes rechazar o retirar los permisos de Salud en cualquier momento. Sin permisos, la app funciona de forma limitada. La ubicación se pide solo para la tarjeta Tiempo: sin ella, la tarjeta no aparece.</p>
+    <p>Puedes rechazar o retirar los permisos de Salud en cualquier momento. Sin permisos, la app funciona de forma limitada. La ubicación se pide solo para la tarjeta Tiempo: sin ella, la tarjeta no aparece. La cámara se pide solo cuando fotografías una comida, una etiqueta o un código de barras: sin ella, puedes elegir una foto de tu fototeca o escribir la comida.</p>
     <h2>Menores</h2>
     <p>LifeNex no está pensada para niños. No recogemos a sabiendas datos de menores.</p>
     <h2>Suscripciones</h2>
