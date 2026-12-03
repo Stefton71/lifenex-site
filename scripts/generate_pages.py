@@ -679,7 +679,7 @@ PRIVACY = {
     "it": {
         "title": "Privacy — LifeNex",
         "h1": "Informativa sulla privacy",
-        "meta": 'Titolare: Stefano Toncelli · Contatto: <a href="mailto:support@lifenex.it">support@lifenex.it</a><br>Ultimo aggiornamento: 2 dicembre 2026',
+        "meta": 'Titolare: Stefano Toncelli · Contatto: <a href="mailto:support@lifenex.it">support@lifenex.it</a><br>Ultimo aggiornamento: 3 dicembre 2026',
         "nav": "Privacy",
         "contact": "Contatti",
         "back": "Torna alla home",
@@ -718,7 +718,7 @@ PRIVACY = {
     <p>Sul nostro server non ci sono <strong>dati di salute</strong>, a parte il numero totale di allenamenti importati da Salute, se da Salute arrivano misure (solo sì o no) e da quanti giorni hai dati e allenamenti in Salute (solo il numero di giorni), senza valori. Restano solo:</p>
     <ul>
       <li>i contatori delle analisi AI, legati all’abbonamento Apple;</li>
-      <li>i contatori dell’alimentazione (quante stime hai usato nel mese o nel ciclo dell’abbonamento, mai foto, testi o valori dei pasti), legati all’abbonamento Apple oppure a un codice anonimo ricavato dal tuo account iCloud, da cui non si risale all’account (senza iCloud, al dispositivo);</li>
+      <li>i contatori dell’alimentazione (quante stime hai usato nel mese o nel ciclo dell’abbonamento, mai foto, testi o valori dei pasti), legati all’abbonamento Apple oppure a un codice anonimo ricavato dal tuo account iCloud, da cui non si risale all’account (senza iCloud, al dispositivo), insieme all’identificativo casuale del dispositivo che le ha chieste;</li>
       <li>un identificativo casuale del dispositivo, il suo token per le notifiche e un’impronta non reversibile del codice che Apple assegna al download;</li>
       <li>dati tecnici del dispositivo: modello, versione di iOS e dell’app, paese dello store, se è abbinato un Apple Watch e i modelli degli orologi che registrano il battito in Salute (solo marca e modello, mai le misure);</li>
       <li>date di apertura, quante volte usi pagine, funzioni e grafici, anche per tipo di sport, solo il numero e mai i valori, e quali messaggi dell’app hai visto;</li>
@@ -750,7 +750,7 @@ PRIVACY = {
     "en": {
         "title": "Privacy — LifeNex",
         "h1": "Privacy policy",
-        "meta": 'Controller: Stefano Toncelli · Contact: <a href="mailto:support@lifenex.it">support@lifenex.it</a><br>Last updated: 2 December 2026',
+        "meta": 'Controller: Stefano Toncelli · Contact: <a href="mailto:support@lifenex.it">support@lifenex.it</a><br>Last updated: 3 December 2026',
         "nav": "Privacy",
         "contact": "Contact",
         "back": "Back to home",
@@ -789,7 +789,7 @@ PRIVACY = {
     <p>Our server holds no <strong>health data</strong>, apart from the total number of workouts imported from Health, whether any measurements arrive from Health (yes or no only) and for how many days you have had data and workouts in Health (the number of days only), with no values. It keeps only:</p>
     <ul>
       <li>AI analysis counters, linked to the Apple subscription;</li>
-      <li>nutrition counters (how many estimates you used this month or subscription cycle, never photos, texts or meal values), linked to the Apple subscription or to an anonymous code derived from your iCloud account, which cannot be traced back to the account (without iCloud, to the device);</li>
+      <li>nutrition counters (how many estimates you used this month or subscription cycle, never photos, texts or meal values), linked to the Apple subscription or to an anonymous code derived from your iCloud account, which cannot be traced back to the account (without iCloud, to the device), together with the random identifier of the device that requested them;</li>
       <li>a random device identifier, its notification token and an irreversible fingerprint of the code Apple assigns to the download;</li>
       <li>technical device data: model, iOS and app version, store country, whether an Apple Watch is paired and the models of the watches that record heart rate in Health (make and model only, never the readings);</li>
       <li>opening dates, how many times you use pages, features and charts, also by type of sport, the number only and never the values, and which app messages you saw;</li>
@@ -821,7 +821,7 @@ PRIVACY = {
     "fr": {
         "title": "Confidentialité — LifeNex",
         "h1": "Politique de confidentialité",
-        "meta": 'Responsable : Stefano Toncelli · Contact : <a href="mailto:support@lifenex.it">support@lifenex.it</a><br>Dernière mise à jour : 2 décembre 2026',
+        "meta": 'Responsable : Stefano Toncelli · Contact : <a href="mailto:support@lifenex.it">support@lifenex.it</a><br>Dernière mise à jour : 3 décembre 2026',
         "nav": "Confidentialité",
         "contact": "Contact",
         "back": "Retour à l’accueil",
@@ -860,7 +860,7 @@ PRIVACY = {
     <p>Notre serveur ne contient aucune <strong>donnée de santé</strong>, à part le nombre total d’entraînements importés depuis Santé, le fait que des mesures arrivent de Santé (oui ou non seulement) et depuis combien de jours tu as des données et des séances dans Santé (le nombre de jours seulement), sans valeurs. Il conserve uniquement :</p>
     <ul>
       <li>les compteurs d’analyses IA, liés à l’abonnement Apple ;</li>
-      <li>les compteurs de l’alimentation (combien d’estimations vous avez utilisées dans le mois ou le cycle d’abonnement, jamais de photos, de textes ni de valeurs des repas), liés à l’abonnement Apple ou à un code anonyme dérivé de votre compte iCloud, qui ne permet pas de remonter au compte (sans iCloud, à l’appareil) ;</li>
+      <li>les compteurs de l’alimentation (combien d’estimations vous avez utilisées dans le mois ou le cycle d’abonnement, jamais de photos, de textes ni de valeurs des repas), liés à l’abonnement Apple ou à un code anonyme dérivé de votre compte iCloud, qui ne permet pas de remonter au compte (sans iCloud, à l’appareil), avec l’identifiant aléatoire de l’appareil qui les a demandées ;</li>
       <li>un identifiant aléatoire de l’appareil, son jeton de notifications et une empreinte irréversible du code qu’Apple attribue au téléchargement ;</li>
       <li>des données techniques de l’appareil : modèle, version d’iOS et de l’app, pays de l’App Store, présence d’une Apple Watch jumelée et modèles des montres qui enregistrent la fréquence cardiaque dans Santé (marque et modèle uniquement, jamais les mesures) ;</li>
       <li>les dates d’ouverture, le nombre d’utilisations des pages, fonctions et graphiques, y compris par type de sport, uniquement le nombre et jamais les valeurs, et les messages de l’app que vous avez vus ;</li>
@@ -892,7 +892,7 @@ PRIVACY = {
     "de": {
         "title": "Datenschutz — LifeNex",
         "h1": "Datenschutzerklärung",
-        "meta": 'Verantwortlich: Stefano Toncelli · Kontakt: <a href="mailto:support@lifenex.it">support@lifenex.it</a><br>Stand: 2. Dezember 2026',
+        "meta": 'Verantwortlich: Stefano Toncelli · Kontakt: <a href="mailto:support@lifenex.it">support@lifenex.it</a><br>Stand: 3. Dezember 2026',
         "nav": "Datenschutz",
         "contact": "Kontakt",
         "back": "Zur Startseite",
@@ -931,7 +931,7 @@ PRIVACY = {
     <p>Auf unserem Server liegen keine <strong>Gesundheitsdaten</strong>, abgesehen von der Gesamtzahl der aus Health importierten Trainings, davon, ob Messwerte aus Health ankommen (nur ja oder nein), und seit wie vielen Tagen du Daten und Trainings in Health hast (nur die Anzahl der Tage), ohne Werte. Gespeichert werden nur:</p>
     <ul>
       <li>die Zähler der KI-Analysen, verknüpft mit dem Apple-Abo;</li>
-      <li>die Zähler der Ernährung (wie viele Schätzungen du im Monat oder im Abozeitraum genutzt hast, nie Fotos, Texte oder Werte der Mahlzeiten), verknüpft mit dem Apple-Abo oder mit einem anonymen Code, der aus deinem iCloud-Account abgeleitet wird und keinen Rückschluss auf den Account erlaubt (ohne iCloud mit dem Gerät);</li>
+      <li>die Zähler der Ernährung (wie viele Schätzungen du im Monat oder im Abozeitraum genutzt hast, nie Fotos, Texte oder Werte der Mahlzeiten), verknüpft mit dem Apple-Abo oder mit einem anonymen Code, der aus deinem iCloud-Account abgeleitet wird und keinen Rückschluss auf den Account erlaubt (ohne iCloud mit dem Gerät), zusammen mit der zufälligen Kennung des Geräts, das sie angefragt hat;</li>
       <li>eine zufällige Gerätekennung, sein Token für Mitteilungen und ein nicht umkehrbarer Fingerabdruck des Codes, den Apple dem Download zuweist;</li>
       <li>technische Gerätedaten: Modell, iOS- und App-Version, App-Store-Land, ob eine Apple Watch gekoppelt ist, und die Modelle der Uhren, die die Herzfrequenz in Health aufzeichnen (nur Marke und Modell, nie die Messwerte);</li>
       <li>Öffnungsdaten, wie oft du Seiten, Funktionen und Diagramme nutzt, auch nach Sportart, nur die Anzahl und nie die Werte, und welche App-Mitteilungen du gesehen hast;</li>
@@ -963,7 +963,7 @@ PRIVACY = {
     "es": {
         "title": "Privacidad — LifeNex",
         "h1": "Política de privacidad",
-        "meta": 'Responsable: Stefano Toncelli · Contacto: <a href="mailto:support@lifenex.it">support@lifenex.it</a><br>Última actualización: 2 de diciembre de 2026',
+        "meta": 'Responsable: Stefano Toncelli · Contacto: <a href="mailto:support@lifenex.it">support@lifenex.it</a><br>Última actualización: 3 de diciembre de 2026',
         "nav": "Privacidad",
         "contact": "Contacto",
         "back": "Volver al inicio",
@@ -1002,7 +1002,7 @@ PRIVACY = {
     <p>En nuestro servidor no hay <strong>datos de salud</strong>, salvo el número total de entrenamientos importados de Salud, si llegan mediciones de Salud (solo sí o no) y desde cuántos días tienes datos y entrenamientos en Salud (solo el número de días), sin valores. Solo se guardan:</p>
     <ul>
       <li>los contadores de análisis de IA, vinculados a la suscripción de Apple;</li>
-      <li>los contadores de la alimentación (cuántas estimaciones has usado en el mes o en el ciclo de la suscripción, nunca fotos, textos ni valores de las comidas), vinculados a la suscripción de Apple o a un código anónimo derivado de tu cuenta de iCloud, que no permite llegar a la cuenta (sin iCloud, al dispositivo);</li>
+      <li>los contadores de la alimentación (cuántas estimaciones has usado en el mes o en el ciclo de la suscripción, nunca fotos, textos ni valores de las comidas), vinculados a la suscripción de Apple o a un código anónimo derivado de tu cuenta de iCloud, que no permite llegar a la cuenta (sin iCloud, al dispositivo), junto con el identificador aleatorio del dispositivo que las ha pedido;</li>
       <li>un identificador aleatorio del dispositivo, su token de notificaciones y una huella no reversible del código que Apple asigna a la descarga;</li>
       <li>datos técnicos del dispositivo: modelo, versión de iOS y de la app, país de la tienda, si hay un Apple Watch enlazado y los modelos de los relojes que registran la frecuencia cardíaca en Salud (solo marca y modelo, nunca las mediciones);</li>
       <li>fechas de apertura, cuántas veces usas páginas, funciones y gráficos, también por tipo de deporte, solo el número y nunca los valores, y qué mensajes de la app has visto;</li>
