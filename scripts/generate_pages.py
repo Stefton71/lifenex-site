@@ -679,7 +679,7 @@ PRIVACY = {
     "it": {
         "title": "Privacy — LifeNex",
         "h1": "Informativa sulla privacy",
-        "meta": 'Titolare: Stefano Toncelli · Contatto: <a href="mailto:support@lifenex.it">support@lifenex.it</a><br>Ultimo aggiornamento: 5 dicembre 2026',
+        "meta": 'Titolare: Stefano Toncelli · Contatto: <a href="mailto:support@lifenex.it">support@lifenex.it</a><br>Ultimo aggiornamento: 21 dicembre 2026',
         "nav": "Privacy",
         "contact": "Contatti",
         "back": "Torna alla home",
@@ -708,6 +708,7 @@ PRIVACY = {
     <p><strong>Alimentazione (stima dei pasti):</strong> quando chiedi la stima di un pasto, LifeNex invia solo quello che scegli tu in quel momento: la <strong>foto del piatto</strong>, la <strong>foto dell’etichetta</strong> oppure la <strong>descrizione</strong> che scrivi, insieme al tipo di pasto. La richiesta passa dal nostro server (regione Unione Europea), che conta le stime usate e non ne conserva il contenuto, e arriva a un <strong>fornitore esterno di intelligenza artificiale</strong> che, per nostro conto, riconosce gli alimenti e stima quantità e valori nutrizionali, alle stesse condizioni descritte sopra (niente addestramento, conservazione limitata solo per prevenire abusi, possibile trattamento fuori dallo Spazio Economico Europeo con le stesse garanzie). Le stime sono indicative e non sostituiscono il parere di un medico o di un nutrizionista. Puoi anche registrare i pasti a mano, senza inviare nulla.</p>
     <p><strong>Codice a barre:</strong> l’app cerca il prodotto in un <strong>database pubblico di alimenti</strong>, inviando solo il numero del codice.</p>
     <p>I pasti che registri, con le loro foto, restano sul tuo iPhone e, se iCloud è attivo, nel tuo iCloud privato. Alle letture con l’AI arrivano solo i totali descritti sopra, e solo quando le chiedi tu.</p>
+    <p><strong>Chat (opzionale, dai 18 anni):</strong> se apri la chat e dai il tuo consenso esplicito, a ogni domanda LifeNex invia il testo della domanda, le ultime domande e risposte della stessa chat (fino a 6) e solo i dati che servono a rispondere, letti sul tuo iPhone: per esempio sonno, battito, HRV, allenamenti con il nome del luogo (mai le coordinate GPS), pasti registrati con i loro valori, peso, obiettivi e previsioni del meteo. Insieme partono la lingua dell’app, la data di oggi e, se è indicato in Salute, il sesso, per rispondere al maschile o al femminile. La richiesta passa dal nostro server (regione Unione Europea), che non conserva né la conversazione né i dati, e arriva al <strong>fornitore esterno di intelligenza artificiale</strong>, alle stesse condizioni descritte sopra (niente addestramento, conservazione fino a 30 giorni solo per prevenire abusi, possibile trattamento fuori dallo Spazio Economico Europeo con le stesse garanzie). Le chat restano salvate solo sul dispositivo su cui le scrivi. Se usi «Segnala» su una risposta, riceviamo solo quella domanda e quella risposta e le cancelliamo dopo 6 mesi. Puoi ritirare il consenso quando vuoi dalle impostazioni della chat.</p>
     <p><strong>Meteo (opzionale):</strong> solo se accendi la card Meteo in Oggi e consenti la posizione, l’app usa la tua <strong>posizione</strong>, solo mentre la usi, per mostrarti il nome del posto in cui sei, e ne invia ad Apple (servizio Apple Meteo, WeatherKit) una versione arrotondata a circa 1 km per avere il meteo della zona. Non la salviamo sul nostro server e non la colleghiamo a te; sul telefono resta solo l’ultimo meteo scaricato. Puoi spegnere la card o revocare la posizione in Impostazioni → Privacy → Localizzazione.</p>
     <p><strong>Mappe e rilievo:</strong> per mostrare i percorsi l’app scarica le immagini della mappa da Apple Mappe e, nelle viste 3D, le quote del terreno della zona da un servizio pubblico di dati sul terreno. Queste richieste indicano solo l’area di mappa da scaricare (riquadri di alcuni chilometri), non il tracciato GPS, i tempi o altri dati di Salute, e non sono collegate a te; come per qualsiasi sito web, il fornitore vede l’indirizzo IP della connessione. Le quote scaricate restano in cache sul tuo iPhone.</p>
     <p><strong>iCloud (sincronizzazione tra i tuoi dispositivi):</strong> se iCloud è attivo, le letture AI salvate, i pasti che registri con i preferiti e i tuoi alimenti, i tuoi obiettivi, i valori che indichi sulla mappa dei muscoli (fatica, indolenzimento, infortunio) e alcune preferenze (zone cardiache, disposizione della dashboard, lingua, consenso alla lettura intelligente) vengono copiati nel <strong>tuo iCloud privato</strong>, così li ritrovi su iPhone e iPad con lo stesso Apple ID. Sono conservati da Apple nel tuo account: noi non possiamo leggerli. I dati di Salute non passano da qui: li sincronizza Apple Salute.</p>
@@ -719,6 +720,7 @@ PRIVACY = {
     <ul>
       <li>i contatori delle analisi AI, legati all’abbonamento Apple;</li>
       <li>i contatori dell’alimentazione (quante stime hai usato nel mese o nel ciclo dell’abbonamento, mai foto, testi o valori dei pasti), legati all’abbonamento Apple oppure a un codice anonimo ricavato dal tuo account iCloud, da cui non si risale all’account (senza iCloud, al dispositivo), insieme all’identificativo casuale del dispositivo che le ha chieste;</li>
+      <li>per la chat, un conto legato al codice anonimo del tuo account Apple: quante domande gratuite hai usato, il credito comprato e quanto ne resta, e per ogni domanda solo i token usati e il costo, mai il testo della domanda o della risposta; per i pacchetti comprati, l’identificativo della transazione Apple, il prodotto, il prezzo e il paese dello store;</li>
       <li>un identificativo casuale del dispositivo, il suo token per le notifiche e un’impronta non reversibile del codice che Apple assegna al download;</li>
       <li>dati tecnici del dispositivo: modello, versione di iOS e dell’app, paese dello store, se è abbinato un Apple Watch e i modelli degli orologi che registrano il battito in Salute (solo marca e modello, mai le misure);</li>
       <li>date di apertura, quante volte usi pagine, funzioni e grafici, anche per tipo di sport, solo il numero e mai i valori, e quali messaggi dell’app hai visto;</li>
@@ -731,6 +733,7 @@ PRIVACY = {
       <li><strong>Assistenza e statistiche d’uso:</strong> il nostro legittimo interesse a far funzionare e migliorare l’app; puoi opporti.</li>
       <li><strong>Analisi intelligente con AI:</strong> il tuo consenso esplicito, anche per i dati sulla salute, che puoi revocare in Preferenze.</li>
       <li><strong>Stima dei pasti:</strong> il tuo consenso esplicito, che dai la prima volta che chiedi una stima e poi ogni volta che invii una foto o una descrizione.</li>
+          <li><strong>Chat:</strong> il tuo consenso esplicito, anche per i dati sulla salute, che dai prima di usarla e puoi ritirare dalle impostazioni della chat. Per il pacchetto di domande: il contratto con te.</li>
     </ul>
 
     <h2>I tuoi diritti</h2>
@@ -739,9 +742,10 @@ PRIVACY = {
     <h2>Permessi</h2>
     <p>Puoi rifiutare o revocare i permessi Salute in qualsiasi momento. Senza permessi l’app funziona in modo limitato. La posizione si chiede solo per la card Meteo: senza, la card non compare. La fotocamera si chiede solo quando fotografi un pasto, un’etichetta o un codice a barre: senza, puoi scegliere una foto dalla libreria o scrivere il pasto.</p>
     <h2>Minori</h2>
-    <p>LifeNex non è destinata a bambini. Non raccogliamo consapevolmente dati di minori.</p>
+    <p>LifeNex non è destinata a bambini. Non raccogliamo consapevolmente dati di minori. La chat è riservata a chi ha almeno 18 anni.</p>
     <h2>Abbonamenti</h2>
     <p>Gli abbonamenti Plus e Max sono gestiti da Apple tramite l’App Store. LifeNex legge lo stato dell’abbonamento per sbloccare funzioni e quote di analisi intelligente e invia al nostro server la prova d’acquisto firmata da Apple (identificativo della transazione, prodotto, date) per verificare l’abbonamento e contare le analisi. LifeNex non riceve né conserva dati di pagamento.</p>
+    <p>Il <strong>pacchetto di domande della chat</strong> è un acquisto singolo, senza rinnovo, gestito da Apple. Per aggiungere il credito l’app invia al nostro server la prova d’acquisto firmata da Apple (identificativo della transazione, prodotto, prezzo e paese dello store); se Apple rimborsa l’acquisto, il credito del pacchetto viene tolto.</p>
     <h2>Modifiche</h2>
     <p>Se cambierà il modo in cui trattiamo i dati, aggiorneremo questa pagina <strong>prima</strong> che la modifica arrivi nell’app.</p>
     <p>Per domande: <a href="mailto:support@lifenex.it">support@lifenex.it</a></p>
@@ -750,7 +754,7 @@ PRIVACY = {
     "en": {
         "title": "Privacy — LifeNex",
         "h1": "Privacy policy",
-        "meta": 'Controller: Stefano Toncelli · Contact: <a href="mailto:support@lifenex.it">support@lifenex.it</a><br>Last updated: 5 December 2026',
+        "meta": 'Controller: Stefano Toncelli · Contact: <a href="mailto:support@lifenex.it">support@lifenex.it</a><br>Last updated: 21 December 2026',
         "nav": "Privacy",
         "contact": "Contact",
         "back": "Back to home",
@@ -779,6 +783,7 @@ PRIVACY = {
     <p><strong>Nutrition (meal estimates):</strong> when you ask for a meal estimate, LifeNex sends only what you choose at that moment: the <strong>photo of your plate</strong>, the <strong>photo of the label</strong> or the <strong>description</strong> you write, together with the meal type. The request goes through our server (European Union region), which counts the estimates used and does not keep their content, to an <strong>external artificial intelligence provider</strong> that, on our behalf, recognises the foods and estimates quantities and nutritional values, under the same conditions described above (no training, limited retention only to prevent abuse, possible processing outside the European Economic Area with the same safeguards). Estimates are indicative and do not replace the advice of a doctor or a nutritionist. You can also log meals by hand, without sending anything.</p>
     <p><strong>Barcode:</strong> the app looks up the product in a <strong>public food database</strong>, sending only the barcode number.</p>
     <p>The meals you log, with their photos, stay on your iPhone and, if iCloud is on, in your private iCloud. AI readings receive only the totals described above, and only when you ask for them.</p>
+    <p><strong>Chat (optional, 18+):</strong> if you open the chat and give your explicit consent, with each question LifeNex sends the text of the question, the latest questions and answers of the same chat (up to 6) and only the data needed to answer, read on your iPhone: for example sleep, heart rate, HRV, workouts with the place name (never GPS coordinates), logged meals with their values, weight, goals and the weather forecast. The app language, today’s date and, if set in Health, your sex (to address you correctly) are sent too. The request goes through our server (European Union region), which keeps neither the conversation nor the data, and reaches the <strong>external artificial intelligence provider</strong> under the same conditions described above (no training, retention up to 30 days only to prevent abuse, possible processing outside the European Economic Area with the same safeguards). Chats are saved only on the device where you write them. If you use “Report” on an answer, we receive only that question and that answer and delete them after 6 months. You can withdraw consent at any time from the chat settings.</p>
     <p><strong>Weather (optional):</strong> only if you turn on the Weather card in Today and allow location, the app uses your <strong>location</strong>, only while you use it, to show the name of the place you’re in, and sends Apple (Apple Weather service, WeatherKit) a version rounded to about 1 km to get the weather for your area. We do not store it on our server or link it to you; the phone keeps only the last weather downloaded. You can turn the card off or revoke location in Settings → Privacy → Location Services.</p>
     <p><strong>Maps and terrain:</strong> to show your routes the app downloads map imagery from Apple Maps and, in 3D views, terrain elevation for the area from a public terrain data service. These requests only specify the map area to download (tiles a few kilometres wide), not your GPS track, times or any other Health data, and they are not linked to you; as with any website, the provider sees the IP address of the connection. Downloaded elevation data stays cached on your iPhone.</p>
     <p><strong>iCloud (sync across your devices):</strong> if iCloud is on, saved AI readings, the meals you log with your favourites and your foods, your goals, the values you report on the muscle map (fatigue, soreness, injury) and some preferences (heart rate zones, dashboard layout, language, smart reading consent) are copied to <strong>your private iCloud</strong>, so you find them on iPhone and iPad with the same Apple ID. They are stored by Apple in your account: we cannot read them. Health data does not go through here: Apple Health syncs it.</p>
@@ -790,6 +795,7 @@ PRIVACY = {
     <ul>
       <li>AI analysis counters, linked to the Apple subscription;</li>
       <li>nutrition counters (how many estimates you used this month or subscription cycle, never photos, texts or meal values), linked to the Apple subscription or to an anonymous code derived from your iCloud account, which cannot be traced back to the account (without iCloud, to the device), together with the random identifier of the device that requested them;</li>
+      <li>for the chat, an account linked to the anonymous code of your Apple account: how many free questions you have used, the credit bought and how much is left, and for each question only the tokens used and the cost, never the text of the question or the answer; for packs you buy, the Apple transaction identifier, product, price and store country;</li>
       <li>a random device identifier, its notification token and an irreversible fingerprint of the code Apple assigns to the download;</li>
       <li>technical device data: model, iOS and app version, store country, whether an Apple Watch is paired and the models of the watches that record heart rate in Health (make and model only, never the readings);</li>
       <li>opening dates, how many times you use pages, features and charts, also by type of sport, the number only and never the values, and which app messages you saw;</li>
@@ -802,6 +808,7 @@ PRIVACY = {
       <li><strong>Support and usage statistics:</strong> our legitimate interest in running and improving the app; you can object.</li>
       <li><strong>Smart analysis with AI:</strong> your explicit consent, including for health-related data, which you can withdraw in Settings.</li>
       <li><strong>Meal estimates:</strong> your explicit consent, given the first time you ask for an estimate and then each time you send a photo or a description.</li>
+          <li><strong>Chat:</strong> your explicit consent, including for health data, given before using it and revocable from the chat settings. For the question pack: the contract with you.</li>
     </ul>
 
     <h2>Your rights</h2>
@@ -810,9 +817,10 @@ PRIVACY = {
     <h2>Permissions</h2>
     <p>You can refuse or revoke Health permissions at any time. Without permissions the app works in a limited way. Location is requested only for the Weather card: without it, the card is not shown. The camera is requested only when you photograph a meal, a label or a barcode: without it, you can pick a photo from your library or type the meal.</p>
     <h2>Children</h2>
-    <p>LifeNex is not intended for children. We do not knowingly collect data from minors.</p>
+    <p>LifeNex is not intended for children. We do not knowingly collect data from minors. The chat is only for people aged 18 or over.</p>
     <h2>Subscriptions</h2>
     <p>Plus and Max subscriptions are managed by Apple through the App Store. LifeNex reads the subscription status to unlock features and smart analysis quotas, and sends our server the purchase proof signed by Apple (transaction identifier, product, dates) to verify the subscription and count analyses. LifeNex does not receive or store payment data.</p>
+    <p>The <strong>chat question pack</strong> is a one-time purchase, with no renewal, managed by Apple. To add the credit, the app sends our server the proof of purchase signed by Apple (transaction identifier, product, price and store country); if Apple refunds the purchase, the pack’s credit is removed.</p>
     <h2>Changes</h2>
     <p>If the way we process data changes, we will update this page <strong>before</strong> the change reaches the app.</p>
     <p>Questions: <a href="mailto:support@lifenex.it">support@lifenex.it</a></p>
@@ -821,7 +829,7 @@ PRIVACY = {
     "fr": {
         "title": "Confidentialité — LifeNex",
         "h1": "Politique de confidentialité",
-        "meta": 'Responsable : Stefano Toncelli · Contact : <a href="mailto:support@lifenex.it">support@lifenex.it</a><br>Dernière mise à jour : 5 décembre 2026',
+        "meta": 'Responsable : Stefano Toncelli · Contact : <a href="mailto:support@lifenex.it">support@lifenex.it</a><br>Dernière mise à jour : 21 décembre 2026',
         "nav": "Confidentialité",
         "contact": "Contact",
         "back": "Retour à l’accueil",
@@ -850,6 +858,7 @@ PRIVACY = {
     <p><strong>Alimentation (estimation des repas) :</strong> quand vous demandez l’estimation d’un repas, LifeNex envoie uniquement ce que vous choisissez à ce moment-là : la <strong>photo de l’assiette</strong>, la <strong>photo de l’étiquette</strong> ou la <strong>description</strong> que vous écrivez, avec le type de repas. La demande passe par notre serveur (région Union européenne), qui compte les estimations utilisées sans en conserver le contenu, et arrive à un <strong>fournisseur externe d’intelligence artificielle</strong> qui, pour notre compte, reconnaît les aliments et estime les quantités et les valeurs nutritionnelles, aux mêmes conditions que ci-dessus (pas d’entraînement, conservation limitée uniquement pour prévenir les abus, traitement possible en dehors de l’Espace économique européen avec les mêmes garanties). Les estimations sont indicatives et ne remplacent pas l’avis d’un médecin ou d’un nutritionniste. Vous pouvez aussi saisir vos repas à la main, sans rien envoyer.</p>
     <p><strong>Code-barres :</strong> l’app recherche le produit dans une <strong>base de données publique d’aliments</strong>, en envoyant uniquement le numéro du code.</p>
     <p>Les repas que vous enregistrez, avec leurs photos, restent sur votre iPhone et, si iCloud est activé, dans votre iCloud privé. Les lectures par IA ne reçoivent que les totaux décrits plus haut, et seulement quand vous les demandez.</p>
+    <p><strong>Chat (facultatif, dès 18 ans) :</strong> si vous ouvrez le chat et donnez votre consentement explicite, à chaque question LifeNex envoie le texte de la question, les dernières questions et réponses du même chat (jusqu’à 6) et uniquement les données nécessaires pour répondre, lues sur votre iPhone : par exemple sommeil, fréquence cardiaque, VFC, entraînements avec le nom du lieu (jamais les coordonnées GPS), repas enregistrés avec leurs valeurs, poids, objectifs et prévisions météo. La langue de l’app, la date du jour et, s’il est indiqué dans Santé, votre sexe (pour s’adresser à vous correctement) sont aussi envoyés. La demande passe par notre serveur (région Union européenne), qui ne conserve ni la conversation ni les données, et parvient au <strong>fournisseur externe d’intelligence artificielle</strong>, aux mêmes conditions que ci-dessus (pas d’entraînement, conservation jusqu’à 30 jours uniquement pour prévenir les abus, traitement possible hors de l’Espace économique européen avec les mêmes garanties). Les chats restent enregistrés uniquement sur l’appareil où vous les écrivez. Si vous utilisez « Signaler » sur une réponse, nous recevons uniquement cette question et cette réponse et les supprimons après 6 mois. Vous pouvez retirer votre consentement à tout moment dans les réglages du chat.</p>
     <p><strong>Météo (facultatif) :</strong> uniquement si vous activez la carte Météo dans Aujourd’hui et autorisez la localisation, l’app utilise votre <strong>position</strong>, seulement pendant l’utilisation, pour afficher le nom du lieu où vous êtes, et envoie à Apple (service Météo d’Apple, WeatherKit) une version arrondie à environ 1 km pour obtenir la météo de votre zone. Nous ne la conservons pas sur notre serveur et ne la relions pas à vous ; le téléphone garde seulement la dernière météo téléchargée. Vous pouvez désactiver la carte ou retirer la localisation dans Réglages → Confidentialité → Service de localisation.</p>
     <p><strong>Cartes et relief :</strong> pour afficher vos parcours, l’app télécharge les images de carte depuis Plans d’Apple et, dans les vues 3D, l’altitude du terrain de la zone depuis un service public de données de terrain. Ces requêtes indiquent uniquement la zone de carte à télécharger (des tuiles de quelques kilomètres), pas votre tracé GPS, vos horaires ni d’autres données Santé, et ne sont pas liées à vous ; comme pour tout site web, le fournisseur voit l’adresse IP de la connexion. Les altitudes téléchargées restent en cache sur votre iPhone.</p>
     <p><strong>iCloud (synchronisation entre vos appareils) :</strong> si iCloud est activé, les lectures IA enregistrées, les repas que vous enregistrez avec vos favoris et vos aliments, vos objectifs, les valeurs indiquées sur la carte des muscles (fatigue, courbatures, blessure) et certaines préférences (zones cardiaques, disposition du tableau de bord, langue, consentement à la lecture intelligente) sont copiés dans <strong>votre iCloud privé</strong>, pour les retrouver sur iPhone et iPad avec le même identifiant Apple. Ils sont conservés par Apple dans votre compte : nous ne pouvons pas les lire. Les données Santé ne passent pas par ici : Apple Santé les synchronise.</p>
@@ -861,6 +870,7 @@ PRIVACY = {
     <ul>
       <li>les compteurs d’analyses IA, liés à l’abonnement Apple ;</li>
       <li>les compteurs de l’alimentation (combien d’estimations vous avez utilisées dans le mois ou le cycle d’abonnement, jamais de photos, de textes ni de valeurs des repas), liés à l’abonnement Apple ou à un code anonyme dérivé de votre compte iCloud, qui ne permet pas de remonter au compte (sans iCloud, à l’appareil), avec l’identifiant aléatoire de l’appareil qui les a demandées ;</li>
+      <li>pour le chat, un compte lié au code anonyme de votre compte Apple : combien de questions gratuites vous avez utilisées, le crédit acheté et ce qu’il en reste, et pour chaque question uniquement les jetons utilisés et le coût, jamais le texte de la question ou de la réponse ; pour les packs achetés, l’identifiant de transaction Apple, le produit, le prix et le pays du store ;</li>
       <li>un identifiant aléatoire de l’appareil, son jeton de notifications et une empreinte irréversible du code qu’Apple attribue au téléchargement ;</li>
       <li>des données techniques de l’appareil : modèle, version d’iOS et de l’app, pays de l’App Store, présence d’une Apple Watch jumelée et modèles des montres qui enregistrent la fréquence cardiaque dans Santé (marque et modèle uniquement, jamais les mesures) ;</li>
       <li>les dates d’ouverture, le nombre d’utilisations des pages, fonctions et graphiques, y compris par type de sport, uniquement le nombre et jamais les valeurs, et les messages de l’app que vous avez vus ;</li>
@@ -873,6 +883,7 @@ PRIVACY = {
       <li><strong>Assistance et statistiques d’utilisation :</strong> notre intérêt légitime à faire fonctionner et améliorer l’app ; vous pouvez vous y opposer.</li>
       <li><strong>Analyse intelligente avec IA :</strong> votre consentement explicite, y compris pour les données de santé, que vous pouvez retirer dans les Préférences.</li>
       <li><strong>Estimation des repas :</strong> votre consentement explicite, donné la première fois que vous demandez une estimation, puis à chaque envoi d’une photo ou d’une description.</li>
+          <li><strong>Chat :</strong> votre consentement explicite, y compris pour les données de santé, donné avant de l’utiliser et révocable dans les réglages du chat. Pour le pack de questions : le contrat avec vous.</li>
     </ul>
 
     <h2>Vos droits</h2>
@@ -881,9 +892,10 @@ PRIVACY = {
     <h2>Autorisations</h2>
     <p>Vous pouvez refuser ou révoquer les autorisations Santé à tout moment. Sans autorisations, l’app fonctionne de façon limitée. La localisation n’est demandée que pour la carte Météo : sans elle, la carte ne s’affiche pas. L’appareil photo n’est demandé que lorsque vous photographiez un repas, une étiquette ou un code-barres : sans lui, vous pouvez choisir une photo dans votre bibliothèque ou écrire le repas.</p>
     <h2>Mineurs</h2>
-    <p>LifeNex n’est pas destinée aux enfants. Nous ne collectons pas sciemment de données de mineurs.</p>
+    <p>LifeNex n’est pas destinée aux enfants. Nous ne collectons pas sciemment de données de mineurs. Le chat est réservé aux personnes de 18 ans ou plus.</p>
     <h2>Abonnements</h2>
     <p>Les abonnements Plus et Max sont gérés par Apple via l’App Store. LifeNex lit l’état de l’abonnement pour débloquer des fonctions et des quotas d’analyse intelligente, et envoie à notre serveur la preuve d’achat signée par Apple (identifiant de transaction, produit, dates) pour vérifier l’abonnement et compter les analyses. LifeNex ne reçoit ni ne conserve de données de paiement.</p>
+    <p>Le <strong>pack de questions du chat</strong> est un achat unique, sans renouvellement, géré par Apple. Pour ajouter le crédit, l’app envoie à notre serveur la preuve d’achat signée par Apple (identifiant de transaction, produit, prix et pays du store) ; si Apple rembourse l’achat, le crédit du pack est retiré.</p>
     <h2>Modifications</h2>
     <p>Si notre façon de traiter les données change, nous mettrons cette page à jour <strong>avant</strong> que la modification arrive dans l’app.</p>
     <p>Questions : <a href="mailto:support@lifenex.it">support@lifenex.it</a></p>
@@ -892,7 +904,7 @@ PRIVACY = {
     "de": {
         "title": "Datenschutz — LifeNex",
         "h1": "Datenschutzerklärung",
-        "meta": 'Verantwortlich: Stefano Toncelli · Kontakt: <a href="mailto:support@lifenex.it">support@lifenex.it</a><br>Stand: 5. Dezember 2026',
+        "meta": 'Verantwortlich: Stefano Toncelli · Kontakt: <a href="mailto:support@lifenex.it">support@lifenex.it</a><br>Stand: 21. Dezember 2026',
         "nav": "Datenschutz",
         "contact": "Kontakt",
         "back": "Zur Startseite",
@@ -921,6 +933,7 @@ PRIVACY = {
     <p><strong>Ernährung (Schätzung von Mahlzeiten):</strong> Wenn du eine Mahlzeit schätzen lässt, sendet LifeNex nur das, was du in diesem Moment auswählst: das <strong>Foto deines Tellers</strong>, das <strong>Foto des Etiketts</strong> oder die <strong>Beschreibung</strong>, die du schreibst, zusammen mit der Art der Mahlzeit. Die Anfrage läuft über unseren Server (Region Europäische Union), der die genutzten Schätzungen zählt und ihren Inhalt nicht speichert, zu einem <strong>externen Anbieter künstlicher Intelligenz</strong>, der in unserem Auftrag die Lebensmittel erkennt und Mengen und Nährwerte schätzt, zu denselben Bedingungen wie oben (kein Training, begrenzte Aufbewahrung nur zur Missbrauchsverhinderung, mögliche Verarbeitung außerhalb des Europäischen Wirtschaftsraums mit denselben Garantien). Die Schätzungen sind Richtwerte und ersetzen nicht den Rat einer Ärztin, eines Arztes oder einer Ernährungsfachkraft. Du kannst Mahlzeiten auch von Hand eintragen, ohne etwas zu senden.</p>
     <p><strong>Barcode:</strong> Die App sucht das Produkt in einer <strong>öffentlichen Lebensmitteldatenbank</strong> und sendet dabei nur die Nummer des Codes.</p>
     <p>Die Mahlzeiten, die du einträgst, bleiben mit ihren Fotos auf deinem iPhone und, wenn iCloud aktiv ist, in deiner privaten iCloud. KI-Lesungen erhalten nur die oben beschriebenen Summen, und nur wenn du sie anforderst.</p>
+    <p><strong>Chat (optional, ab 18):</strong> Wenn du den Chat öffnest und ausdrücklich zustimmst, sendet LifeNex bei jeder Frage den Text der Frage, die letzten Fragen und Antworten desselben Chats (bis zu 6) und nur die Daten, die für die Antwort nötig sind, gelesen auf deinem iPhone: zum Beispiel Schlaf, Herzfrequenz, HRV, Trainings mit dem Ortsnamen (nie GPS-Koordinaten), erfasste Mahlzeiten mit ihren Werten, Gewicht, Ziele und die Wettervorhersage. Außerdem werden die App-Sprache, das heutige Datum und, falls in Health angegeben, dein Geschlecht (für die richtige Anrede) gesendet. Die Anfrage läuft über unseren Server (Region Europäische Union), der weder das Gespräch noch die Daten speichert, und erreicht den <strong>externen Anbieter künstlicher Intelligenz</strong> zu denselben Bedingungen wie oben (kein Training, Speicherung bis zu 30 Tage nur zur Missbrauchsverhinderung, mögliche Verarbeitung außerhalb des Europäischen Wirtschaftsraums mit denselben Garantien). Chats bleiben nur auf dem Gerät gespeichert, auf dem du sie schreibst. Wenn du bei einer Antwort „Melden“ verwendest, erhalten wir nur diese Frage und diese Antwort und löschen sie nach 6 Monaten. Du kannst die Zustimmung jederzeit in den Chat-Einstellungen widerrufen.</p>
     <p><strong>Wetter (optional):</strong> Nur wenn du die Wetter-Karte in Heute einschaltest und den Standort erlaubst, verwendet die App deinen <strong>Standort</strong>, nur während der Nutzung, um den Namen deines Ortes anzuzeigen, und sendet Apple (Apple Wetter, WeatherKit) eine auf etwa 1 km gerundete Version, um das Wetter deiner Umgebung zu erhalten. Wir speichern ihn nicht auf unserem Server und verknüpfen ihn nicht mit dir; auf dem Telefon bleibt nur das zuletzt geladene Wetter. Du kannst die Karte ausschalten oder den Standort unter Einstellungen → Datenschutz → Ortungsdienste widerrufen.</p>
     <p><strong>Karten und Gelände:</strong> Um deine Routen anzuzeigen, lädt die App Kartenbilder von Apple Karten und in den 3D-Ansichten Geländehöhen der Umgebung von einem öffentlichen Dienst für Geländedaten. Diese Anfragen enthalten nur den zu ladenden Kartenbereich (Kacheln von einigen Kilometern), nicht deine GPS-Route, Zeiten oder andere Health-Daten, und sind nicht mit dir verknüpft; wie bei jeder Website sieht der Anbieter die IP-Adresse der Verbindung. Die geladenen Höhendaten bleiben im Cache auf deinem iPhone.</p>
     <p><strong>iCloud (Synchronisierung zwischen deinen Geräten):</strong> Wenn iCloud aktiv ist, werden gespeicherte KI-Auswertungen, die Mahlzeiten, die du einträgst, mit deinen Favoriten und deinen Lebensmitteln, deine Ziele, die auf der Muskelkarte angegebenen Werte (Ermüdung, Muskelkater, Verletzung) und einige Einstellungen (Herzfrequenzzonen, Dashboard-Anordnung, Sprache, Einwilligung zur intelligenten Lesung) in <strong>deine private iCloud</strong> kopiert, damit du sie auf iPhone und iPad mit derselben Apple-ID wiederfindest. Apple speichert sie in deinem Konto: Wir können sie nicht lesen. Health-Daten laufen nicht darüber: Die synchronisiert Apple Health.</p>
@@ -932,6 +945,7 @@ PRIVACY = {
     <ul>
       <li>die Zähler der KI-Analysen, verknüpft mit dem Apple-Abo;</li>
       <li>die Zähler der Ernährung (wie viele Schätzungen du im Monat oder im Abozeitraum genutzt hast, nie Fotos, Texte oder Werte der Mahlzeiten), verknüpft mit dem Apple-Abo oder mit einem anonymen Code, der aus deinem iCloud-Account abgeleitet wird und keinen Rückschluss auf den Account erlaubt (ohne iCloud mit dem Gerät), zusammen mit der zufälligen Kennung des Geräts, das sie angefragt hat;</li>
+      <li>für den Chat ein Konto, verknüpft mit dem anonymen Code deines Apple-Accounts: wie viele kostenlose Fragen du genutzt hast, das gekaufte Guthaben und was davon übrig ist, und für jede Frage nur die verwendeten Tokens und die Kosten, nie der Text der Frage oder der Antwort; für gekaufte Pakete die Apple-Transaktionskennung, das Produkt, der Preis und das Store-Land;</li>
       <li>eine zufällige Gerätekennung, sein Token für Mitteilungen und ein nicht umkehrbarer Fingerabdruck des Codes, den Apple dem Download zuweist;</li>
       <li>technische Gerätedaten: Modell, iOS- und App-Version, App-Store-Land, ob eine Apple Watch gekoppelt ist, und die Modelle der Uhren, die die Herzfrequenz in Health aufzeichnen (nur Marke und Modell, nie die Messwerte);</li>
       <li>Öffnungsdaten, wie oft du Seiten, Funktionen und Diagramme nutzt, auch nach Sportart, nur die Anzahl und nie die Werte, und welche App-Mitteilungen du gesehen hast;</li>
@@ -944,6 +958,7 @@ PRIVACY = {
       <li><strong>Support und Nutzungsstatistik:</strong> unser berechtigtes Interesse, die App zu betreiben und zu verbessern; du kannst widersprechen.</li>
       <li><strong>Intelligente Analyse mit KI:</strong> deine ausdrückliche Einwilligung, auch für Gesundheitsdaten, die du in den Einstellungen widerrufen kannst.</li>
       <li><strong>Schätzung von Mahlzeiten:</strong> deine ausdrückliche Einwilligung, die du beim ersten Mal gibst, wenn du eine Schätzung anforderst, und danach jedes Mal, wenn du ein Foto oder eine Beschreibung sendest.</li>
+          <li><strong>Chat:</strong> deine ausdrückliche Einwilligung, auch für Gesundheitsdaten, die du vor der Nutzung gibst und in den Chat-Einstellungen widerrufen kannst. Für das Fragenpaket: der Vertrag mit dir.</li>
     </ul>
 
     <h2>Deine Rechte</h2>
@@ -952,9 +967,10 @@ PRIVACY = {
     <h2>Berechtigungen</h2>
     <p>Du kannst Health-Berechtigungen jederzeit verweigern oder widerrufen. Ohne Berechtigungen funktioniert die App nur eingeschränkt. Der Standort wird nur für die Wetter-Karte abgefragt: Ohne ihn erscheint die Karte nicht. Die Kamera wird nur abgefragt, wenn du eine Mahlzeit, ein Etikett oder einen Barcode fotografierst: Ohne sie kannst du ein Foto aus deiner Mediathek wählen oder die Mahlzeit eintippen.</p>
     <h2>Kinder</h2>
-    <p>LifeNex ist nicht für Kinder bestimmt. Wir erheben nicht wissentlich Daten von Minderjährigen.</p>
+    <p>LifeNex ist nicht für Kinder bestimmt. Wir erheben nicht wissentlich Daten von Minderjährigen. Der Chat ist nur für Personen ab 18 Jahren.</p>
     <h2>Abonnements</h2>
     <p>Die Abos Plus und Max werden von Apple über den App Store verwaltet. LifeNex liest den Abo-Status, um Funktionen und Kontingente für die intelligente Auswertung freizuschalten, und sendet unserem Server den von Apple signierten Kaufnachweis (Transaktionskennung, Produkt, Daten), um das Abo zu prüfen und Analysen zu zählen. LifeNex erhält und speichert keine Zahlungsdaten.</p>
+    <p>Das <strong>Fragenpaket des Chats</strong> ist ein einmaliger Kauf ohne Verlängerung, verwaltet von Apple. Um das Guthaben hinzuzufügen, sendet die App unserem Server den von Apple signierten Kaufnachweis (Transaktionskennung, Produkt, Preis und Store-Land); erstattet Apple den Kauf, wird das Guthaben des Pakets entfernt.</p>
     <h2>Änderungen</h2>
     <p>Wenn sich die Art der Datenverarbeitung ändert, aktualisieren wir diese Seite, <strong>bevor</strong> die Änderung in die App kommt.</p>
     <p>Fragen: <a href="mailto:support@lifenex.it">support@lifenex.it</a></p>
@@ -963,7 +979,7 @@ PRIVACY = {
     "es": {
         "title": "Privacidad — LifeNex",
         "h1": "Política de privacidad",
-        "meta": 'Responsable: Stefano Toncelli · Contacto: <a href="mailto:support@lifenex.it">support@lifenex.it</a><br>Última actualización: 5 de diciembre de 2026',
+        "meta": 'Responsable: Stefano Toncelli · Contacto: <a href="mailto:support@lifenex.it">support@lifenex.it</a><br>Última actualización: 21 de diciembre de 2026',
         "nav": "Privacidad",
         "contact": "Contacto",
         "back": "Volver al inicio",
@@ -992,6 +1008,7 @@ PRIVACY = {
     <p><strong>Alimentación (estimación de comidas):</strong> cuando pides la estimación de una comida, LifeNex envía solo lo que eliges en ese momento: la <strong>foto del plato</strong>, la <strong>foto de la etiqueta</strong> o la <strong>descripción</strong> que escribes, junto con el tipo de comida. La petición pasa por nuestro servidor (región de la Unión Europea), que cuenta las estimaciones usadas y no guarda su contenido, y llega a un <strong>proveedor externo de inteligencia artificial</strong> que, por cuenta nuestra, reconoce los alimentos y estima cantidades y valores nutricionales, en las mismas condiciones descritas arriba (sin entrenamiento, conservación limitada solo para prevenir abusos, posible tratamiento fuera del Espacio Económico Europeo con las mismas garantías). Las estimaciones son orientativas y no sustituyen el consejo de un médico o de un nutricionista. También puedes registrar las comidas a mano, sin enviar nada.</p>
     <p><strong>Código de barras:</strong> la app busca el producto en una <strong>base de datos pública de alimentos</strong>, enviando solo el número del código.</p>
     <p>Las comidas que registras, con sus fotos, se quedan en tu iPhone y, si iCloud está activado, en tu iCloud privado. Las lecturas con IA solo reciben los totales descritos arriba, y solo cuando las pides.</p>
+    <p><strong>Chat (opcional, desde los 18 años):</strong> si abres el chat y das tu consentimiento explícito, con cada pregunta LifeNex envía el texto de la pregunta, las últimas preguntas y respuestas del mismo chat (hasta 6) y solo los datos necesarios para responder, leídos en tu iPhone: por ejemplo sueño, frecuencia cardiaca, VFC, entrenamientos con el nombre del lugar (nunca las coordenadas GPS), comidas registradas con sus valores, peso, objetivos y el pronóstico del tiempo. También se envían el idioma de la app, la fecha de hoy y, si está indicado en Salud, tu sexo (para dirigirse a ti correctamente). La solicitud pasa por nuestro servidor (región Unión Europea), que no guarda ni la conversación ni los datos, y llega al <strong>proveedor externo de inteligencia artificial</strong>, en las mismas condiciones descritas arriba (sin entrenamiento, conservación de hasta 30 días solo para prevenir abusos, posible tratamiento fuera del Espacio Económico Europeo con las mismas garantías). Los chats quedan guardados solo en el dispositivo donde los escribes. Si usas «Reportar» en una respuesta, recibimos solo esa pregunta y esa respuesta y las borramos a los 6 meses. Puedes retirar el consentimiento cuando quieras desde los ajustes del chat.</p>
     <p><strong>Tiempo (opcional):</strong> solo si activas la tarjeta Tiempo en Hoy y permites la ubicación, la app usa tu <strong>ubicación</strong>, solo mientras la usas, para mostrarte el nombre del lugar donde estás, y envía a Apple (servicio Tiempo de Apple, WeatherKit) una versión redondeada a 1 km aproximadamente para obtener el tiempo de tu zona. No la guardamos en nuestro servidor ni la vinculamos contigo; en el teléfono queda solo el último tiempo descargado. Puedes desactivar la tarjeta o retirar la ubicación en Ajustes → Privacidad → Localización.</p>
     <p><strong>Mapas y relieve:</strong> para mostrar tus rutas, la app descarga las imágenes del mapa de Apple Mapas y, en las vistas 3D, la altitud del terreno de la zona de un servicio público de datos del terreno. Estas peticiones indican solo la zona del mapa que se descarga (cuadros de unos kilómetros), no tu ruta GPS, tus horarios ni otros datos de Salud, y no están vinculadas contigo; como en cualquier web, el proveedor ve la dirección IP de la conexión. Las altitudes descargadas quedan en caché en tu iPhone.</p>
     <p><strong>iCloud (sincronización entre tus dispositivos):</strong> si iCloud está activado, las lecturas de IA guardadas, las comidas que registras con tus favoritos y tus alimentos, tus objetivos, los valores que indicas en el mapa de los músculos (fatiga, agujetas, lesión) y algunas preferencias (zonas de frecuencia cardiaca, disposición del panel, idioma, consentimiento a la lectura inteligente) se copian en <strong>tu iCloud privado</strong>, para que los encuentres en iPhone y iPad con el mismo Apple ID. Apple los guarda en tu cuenta: nosotros no podemos leerlos. Los datos de Salud no pasan por aquí: los sincroniza Apple Salud.</p>
@@ -1003,6 +1020,7 @@ PRIVACY = {
     <ul>
       <li>los contadores de análisis de IA, vinculados a la suscripción de Apple;</li>
       <li>los contadores de la alimentación (cuántas estimaciones has usado en el mes o en el ciclo de la suscripción, nunca fotos, textos ni valores de las comidas), vinculados a la suscripción de Apple o a un código anónimo derivado de tu cuenta de iCloud, que no permite llegar a la cuenta (sin iCloud, al dispositivo), junto con el identificador aleatorio del dispositivo que las ha pedido;</li>
+      <li>para el chat, una cuenta vinculada al código anónimo de tu cuenta de Apple: cuántas preguntas gratuitas has usado, el crédito comprado y cuánto queda, y por cada pregunta solo los tokens usados y el coste, nunca el texto de la pregunta o de la respuesta; para los paquetes comprados, el identificador de la transacción de Apple, el producto, el precio y el país de la tienda;</li>
       <li>un identificador aleatorio del dispositivo, su token de notificaciones y una huella no reversible del código que Apple asigna a la descarga;</li>
       <li>datos técnicos del dispositivo: modelo, versión de iOS y de la app, país de la tienda, si hay un Apple Watch enlazado y los modelos de los relojes que registran la frecuencia cardíaca en Salud (solo marca y modelo, nunca las mediciones);</li>
       <li>fechas de apertura, cuántas veces usas páginas, funciones y gráficos, también por tipo de deporte, solo el número y nunca los valores, y qué mensajes de la app has visto;</li>
@@ -1015,6 +1033,7 @@ PRIVACY = {
       <li><strong>Asistencia y estadísticas de uso:</strong> nuestro interés legítimo en hacer funcionar y mejorar la app; puedes oponerte.</li>
       <li><strong>Análisis inteligente con IA:</strong> tu consentimiento explícito, también para los datos de salud, que puedes retirar en Preferencias.</li>
       <li><strong>Estimación de comidas:</strong> tu consentimiento explícito, que das la primera vez que pides una estimación y luego cada vez que envías una foto o una descripción.</li>
+          <li><strong>Chat:</strong> tu consentimiento explícito, también para los datos de salud, que das antes de usarlo y puedes retirar desde los ajustes del chat. Para el paquete de preguntas: el contrato contigo.</li>
     </ul>
 
     <h2>Tus derechos</h2>
@@ -1023,9 +1042,10 @@ PRIVACY = {
     <h2>Permisos</h2>
     <p>Puedes rechazar o retirar los permisos de Salud en cualquier momento. Sin permisos, la app funciona de forma limitada. La ubicación se pide solo para la tarjeta Tiempo: sin ella, la tarjeta no aparece. La cámara se pide solo cuando fotografías una comida, una etiqueta o un código de barras: sin ella, puedes elegir una foto de tu fototeca o escribir la comida.</p>
     <h2>Menores</h2>
-    <p>LifeNex no está pensada para niños. No recogemos a sabiendas datos de menores.</p>
+    <p>LifeNex no está pensada para niños. No recogemos a sabiendas datos de menores. El chat es solo para personas de 18 años o más.</p>
     <h2>Suscripciones</h2>
     <p>Las suscripciones Plus y Max las gestiona Apple a través del App Store. LifeNex lee el estado de la suscripción para desbloquear funciones y cuotas de análisis inteligente, y envía a nuestro servidor la prueba de compra firmada por Apple (identificador de la transacción, producto, fechas) para verificar la suscripción y contar los análisis. LifeNex no recibe ni guarda datos de pago.</p>
+    <p>El <strong>paquete de preguntas del chat</strong> es una compra única, sin renovación, gestionada por Apple. Para añadir el crédito, la app envía a nuestro servidor la prueba de compra firmada por Apple (identificador de la transacción, producto, precio y país de la tienda); si Apple reembolsa la compra, se retira el crédito del paquete.</p>
     <h2>Cambios</h2>
     <p>Si cambia la forma en que tratamos los datos, actualizaremos esta página <strong>antes</strong> de que el cambio llegue a la app.</p>
     <p>Preguntas: <a href="mailto:support@lifenex.it">support@lifenex.it</a></p>
@@ -1116,7 +1136,7 @@ TERMS = {
     "it": {
         "title": "Termini di utilizzo — LifeNex",
         "h1": "Termini di utilizzo",
-        "meta": 'Titolare: Stefano Toncelli · Contatto: <a href="mailto:support@lifenex.it">support@lifenex.it</a><br>Ultimo aggiornamento: 6 novembre 2026',
+        "meta": 'Titolare: Stefano Toncelli · Contatto: <a href="mailto:support@lifenex.it">support@lifenex.it</a><br>Ultimo aggiornamento: 21 dicembre 2026',
         "body": """
     <p>Usando LifeNex accetti questi termini. Se non sei d’accordo, non usare l’app.</p>
 
@@ -1142,6 +1162,15 @@ TERMS = {
     </ul>
     <p>Per gli abbonamenti auto-rinnovabili vale anche il <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" rel="noopener noreferrer">Contratto di licenza standard per applicazioni (EULA) di Apple</a>, oltre a questi termini.</p>
 
+    <h2>Chat (opzionale, dai 18 anni)</h2>
+    <ul>
+      <li>La chat è riservata a chi ha almeno 18 anni e funziona solo dopo il tuo consenso all’invio dei dati che servono a rispondere (vedi <a href="../privacy/">Informativa privacy</a>).</li>
+      <li>Risponde un’intelligenza artificiale: può sbagliare, anche quando sembra sicura. Le risposte aiutano a leggere i tuoi dati e non sono una diagnosi né un parere medico. Non iniziare, cambiare o sospendere cure, farmaci, diete o allenamenti solo per quello che leggi.</li>
+      <li>Ogni account Apple ha alcune domande gratuite, una volta sola. Poi puoi comprare un pacchetto di domande dall’App Store: è un acquisto singolo, senza rinnovo, al prezzo mostrato al momento dell’acquisto.</li>
+      <li>Il credito del pacchetto cala del costo vero di ogni risposta: il numero di domande indicato è una stima e dipende da quanto sono complesse. Il credito non scade, è legato al tuo account Apple e non è convertibile in denaro.</li>
+      <li>I rimborsi seguono le regole Apple; se Apple rimborsa un pacchetto, il suo credito viene tolto.</li>
+    </ul>
+
     <h2>Responsabilità</h2>
     <p>Non è obbligatorio un account LifeNex. Sei responsabile dell’uso dell’app e delle decisioni che prendi. LifeNex non è responsabile di danni derivanti da un uso non conforme o da dati Salute incompleti o errati.</p>
 
@@ -1157,7 +1186,7 @@ TERMS = {
     "en": {
         "title": "Terms of use — LifeNex",
         "h1": "Terms of use",
-        "meta": 'Controller: Stefano Toncelli · Contact: <a href="mailto:support@lifenex.it">support@lifenex.it</a><br>Last updated: 6 November 2026',
+        "meta": 'Controller: Stefano Toncelli · Contact: <a href="mailto:support@lifenex.it">support@lifenex.it</a><br>Last updated: 21 December 2026',
         "body": """
     <p>By using LifeNex you agree to these terms. If you do not agree, do not use the app.</p>
 
@@ -1183,6 +1212,15 @@ TERMS = {
     </ul>
     <p>Auto-renewable subscriptions are also subject to Apple’s <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" rel="noopener noreferrer">Standard Licensed Application End User License Agreement (EULA)</a>, in addition to these terms.</p>
 
+    <h2>Chat (optional, 18+)</h2>
+    <ul>
+      <li>The chat is only for people aged 18 or over and works only after you consent to sending the data needed to answer (see the <a href="../privacy/">Privacy policy</a>).</li>
+      <li>Answers come from an artificial intelligence: it can be wrong, even when it sounds sure. Answers help you read your data and are not a diagnosis or medical advice. Do not start, change or stop treatments, medicines, diets or training only because of what you read.</li>
+      <li>Each Apple account gets a few free questions, once. After that you can buy a question pack from the App Store: a one-time purchase, with no renewal, at the price shown when you buy.</li>
+      <li>The pack’s credit goes down by the real cost of each answer: the number of questions shown is an estimate and depends on how complex they are. The credit does not expire, is linked to your Apple account and cannot be exchanged for money.</li>
+      <li>Refunds follow Apple’s rules; if Apple refunds a pack, its credit is removed.</li>
+    </ul>
+
     <h2>Responsibility</h2>
     <p>No LifeNex account is required. You are responsible for how you use the app and the decisions you make. LifeNex is not liable for damages from non-compliant use or incomplete or inaccurate Health data.</p>
 
@@ -1198,7 +1236,7 @@ TERMS = {
     "fr": {
         "title": "Conditions d’utilisation — LifeNex",
         "h1": "Conditions d’utilisation",
-        "meta": 'Responsable : Stefano Toncelli · Contact : <a href="mailto:support@lifenex.it">support@lifenex.it</a><br>Dernière mise à jour : 6 novembre 2026',
+        "meta": 'Responsable : Stefano Toncelli · Contact : <a href="mailto:support@lifenex.it">support@lifenex.it</a><br>Dernière mise à jour : 21 décembre 2026',
         "body": """
     <p>En utilisant LifeNex, vous acceptez ces conditions. Sinon, n’utilisez pas l’app.</p>
 
@@ -1223,6 +1261,15 @@ TERMS = {
     </ul>
     <p>Les abonnements à renouvellement automatique sont aussi soumis à l’<a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" rel="noopener noreferrer">EULA standard Apple</a>.</p>
 
+    <h2>Chat (facultatif, dès 18 ans)</h2>
+    <ul>
+      <li>Le chat est réservé aux personnes de 18 ans ou plus et ne fonctionne qu’après votre consentement à l’envoi des données nécessaires pour répondre (voir la <a href="../privacy/">politique de confidentialité</a>).</li>
+      <li>Les réponses viennent d’une intelligence artificielle : elle peut se tromper, même quand elle semble sûre. Elles aident à lire vos données et ne sont ni un diagnostic ni un avis médical. Ne commencez, ne modifiez ni n’arrêtez des soins, médicaments, régimes ou entraînements uniquement sur la base de ce que vous lisez.</li>
+      <li>Chaque compte Apple dispose de quelques questions gratuites, une seule fois. Ensuite, vous pouvez acheter un pack de questions sur l’App Store : un achat unique, sans renouvellement, au prix affiché au moment de l’achat.</li>
+      <li>Le crédit du pack baisse du coût réel de chaque réponse : le nombre de questions indiqué est une estimation et dépend de leur complexité. Le crédit n’expire pas, est lié à votre compte Apple et n’est pas convertible en argent.</li>
+      <li>Les remboursements suivent les règles d’Apple ; si Apple rembourse un pack, son crédit est retiré.</li>
+    </ul>
+
     <h2>Responsabilité</h2>
     <p>Aucun compte LifeNex n’est obligatoire. Vous êtes responsable de l’usage de l’app et de vos décisions.</p>
 
@@ -1235,7 +1282,7 @@ TERMS = {
     "de": {
         "title": "Nutzungsbedingungen — LifeNex",
         "h1": "Nutzungsbedingungen",
-        "meta": 'Verantwortlich: Stefano Toncelli · Kontakt: <a href="mailto:support@lifenex.it">support@lifenex.it</a><br>Stand: 6. November 2026',
+        "meta": 'Verantwortlich: Stefano Toncelli · Kontakt: <a href="mailto:support@lifenex.it">support@lifenex.it</a><br>Stand: 21. Dezember 2026',
         "body": """
     <p>Mit der Nutzung von LifeNex akzeptierst du diese Bedingungen. Wenn nicht, verwende die App nicht.</p>
 
@@ -1260,6 +1307,15 @@ TERMS = {
     </ul>
     <p>Für Auto-Renew-Abos gilt zusätzlich Apples <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" rel="noopener noreferrer">Standard-EULA</a>.</p>
 
+    <h2>Chat (optional, ab 18)</h2>
+    <ul>
+      <li>Der Chat ist nur für Personen ab 18 Jahren und funktioniert erst, nachdem du dem Senden der für die Antwort nötigen Daten zugestimmt hast (siehe <a href="../privacy/">Datenschutzerklärung</a>).</li>
+      <li>Es antwortet eine künstliche Intelligenz: Sie kann sich irren, auch wenn sie sicher klingt. Die Antworten helfen, deine Daten zu lesen, und sind keine Diagnose und kein ärztlicher Rat. Beginne, ändere oder beende Behandlungen, Medikamente, Diäten oder Trainings nicht nur wegen dem, was du liest.</li>
+      <li>Jeder Apple-Account erhält einmalig einige kostenlose Fragen. Danach kannst du im App Store ein Fragenpaket kaufen: ein einmaliger Kauf ohne Verlängerung, zum beim Kauf angezeigten Preis.</li>
+      <li>Das Guthaben des Pakets sinkt um die echten Kosten jeder Antwort: Die angezeigte Zahl der Fragen ist eine Schätzung und hängt davon ab, wie komplex sie sind. Das Guthaben verfällt nicht, ist mit deinem Apple-Account verknüpft und nicht in Geld umtauschbar.</li>
+      <li>Erstattungen folgen den Regeln von Apple; erstattet Apple ein Paket, wird sein Guthaben entfernt.</li>
+    </ul>
+
     <h2>Verantwortung</h2>
     <p>Kein LifeNex-Konto erforderlich. Du bist für die Nutzung der App und deine Entscheidungen verantwortlich.</p>
 
@@ -1272,7 +1328,7 @@ TERMS = {
     "es": {
         "title": "Términos de uso — LifeNex",
         "h1": "Términos de uso",
-        "meta": 'Responsable: Stefano Toncelli · Contacto: <a href="mailto:support@lifenex.it">support@lifenex.it</a><br>Última actualización: 6 de noviembre de 2026',
+        "meta": 'Responsable: Stefano Toncelli · Contacto: <a href="mailto:support@lifenex.it">support@lifenex.it</a><br>Última actualización: 21 de diciembre de 2026',
         "body": """
     <p>Al usar LifeNex aceptas estos términos. Si no estás de acuerdo, no uses la app.</p>
 
@@ -1297,6 +1353,15 @@ TERMS = {
       <li>Plus y Max (mensual o anual) desbloquean funciones y cuotas de análisis inteligente como se describe en la app.</li>
     </ul>
     <p>A las suscripciones de renovación automática se aplica también el <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" rel="noopener noreferrer">Contrato de licencia de usuario final estándar (EULA) de Apple</a>, además de estos términos.</p>
+
+    <h2>Chat (opcional, desde los 18 años)</h2>
+    <ul>
+      <li>El chat es solo para personas de 18 años o más y funciona solo después de tu consentimiento al envío de los datos necesarios para responder (ver la <a href="../privacy/">política de privacidad</a>).</li>
+      <li>Responde una inteligencia artificial: puede equivocarse, incluso cuando parece segura. Las respuestas ayudan a leer tus datos y no son un diagnóstico ni un consejo médico. No empieces, cambies ni suspendas tratamientos, medicamentos, dietas o entrenamientos solo por lo que leas.</li>
+      <li>Cada cuenta de Apple tiene algunas preguntas gratuitas, una sola vez. Después puedes comprar un paquete de preguntas en la App Store: una compra única, sin renovación, al precio mostrado en el momento de la compra.</li>
+      <li>El crédito del paquete baja según el coste real de cada respuesta: el número de preguntas indicado es una estimación y depende de lo complejas que sean. El crédito no caduca, está vinculado a tu cuenta de Apple y no se puede cambiar por dinero.</li>
+      <li>Los reembolsos siguen las reglas de Apple; si Apple reembolsa un paquete, se retira su crédito.</li>
+    </ul>
 
     <h2>Responsabilidad</h2>
     <p>No hace falta una cuenta de LifeNex. Eres responsable del uso de la app y de las decisiones que tomes. LifeNex no se hace responsable de daños derivados de un uso no conforme o de datos de Salud incompletos o erróneos.</p>
