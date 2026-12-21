@@ -300,67 +300,67 @@ COPY = {
     },
 }
 
-# Immagini App Store 1.1.19 (pubblicazione/Marketing/build_v2.py, ordine galleria: l'Energia sempre per prima).
+# Immagini App Store 1.2.8 (pubblicazione/Marketing/build_v3.py, galleria blu del 19 dic 2026; l'Energia sempre per prima).
 STORE_SHOTS = {
     "it": [
-        ('La tua energia dall’Apple Watch', 'Quanta energia hai oggi, per ogni sport.'),
+        ('Quanta energia hai oggi', 'Per ogni sport, dal tuo Apple Watch.'),
+        ('Quali muscoli sono pronti', 'Il recupero di ogni muscolo, dopo ogni allenamento.'),
+        ('Il tuo bilancio energetico', 'Fotografa il pasto: assunte e bruciate, ogni giorno.'),
         ('Stress e sonno dal tuo Apple Watch', 'Ogni mattina vedi come hai dormito e come stai.'),
-        ('Scopri quali muscoli sono pronti', 'Il recupero di ogni muscolo, dopo ogni allenamento.'),
         ('Rivivi ogni percorso in 3D', 'Il tuo allenamento sul paesaggio vero, anche in video. Con Plus.'),
         ('Sfida il te stesso di ieri', 'Due sessioni sullo stesso percorso, fianco a fianco.'),
         ('Allenati con equilibrio', 'Il carico di ogni settimana, confrontato con il tuo ritmo.'),
         ('Tutta la tua salute, in un posto', "Cuore, VO₂ max, sonno, peso e altro, con l'andamento nel tempo."),
         ('I tuoi trend, in parole semplici', "Con l'analisi AI di Plus e Max, anche gli ultimi 30 giorni spiegati."),
         ('I tuoi dati restano tuoi', 'LifeNex legge Salute direttamente sul tuo iPhone.'),
-        ('Sincronizzato con iCloud', 'Letture AI, obiettivi e preferenze su iPhone, iPhone Duo e iPad.'),
     ],
     "en": [
-        ('Your energy from Apple Watch', 'How much energy you have today, for every sport.'),
+        ('How much energy you have today', 'For every sport, from your Apple Watch.'),
+        ('Which muscles are ready', 'Recovery for every muscle, after every workout.'),
+        ('Your energy balance', 'Snap your meal: calories eaten and burned, every day.'),
         ('Stress and sleep from your Apple Watch', 'Every morning, see how you slept and how you feel.'),
-        ('See which muscles are ready', 'Recovery for every muscle, after every workout.'),
         ('Relive every route in 3D', 'Your workout on the real landscape, also as a video. With Plus.'),
         ('Race your past self', 'Two sessions on the same route, side by side.'),
         ('Train in balance', 'Your load every week, compared with your usual rhythm.'),
         ('All your health, in one place', 'Heart, VO₂ max, sleep, weight and more, with trends over time.'),
         ('Your trends, in plain words', 'With Plus and Max AI analysis, your last 30 days explained too.'),
         ('Your data stays yours', 'LifeNex reads Health right on your iPhone.'),
-        ('Synced with iCloud', 'AI readings, goals and preferences on iPhone, iPhone Duo and iPad.'),
     ],
     "fr": [
-        ('Votre énergie depuis l’Apple Watch', 'Votre énergie du jour, pour chaque sport.'),
+        ('Votre énergie du jour', 'Pour chaque sport, depuis votre Apple Watch.'),
+        ('Quels muscles sont prêts', 'La récupération de chaque muscle, après chaque entraînement.'),
+        ('Votre bilan énergétique', 'Photographiez votre repas : calories consommées et brûlées, chaque jour.'),
         ('Stress et sommeil depuis votre Apple Watch', 'Chaque matin, voyez votre sommeil et comment vous allez.'),
-        ('Voyez quels muscles sont prêts', 'La récupération de chaque muscle, après chaque entraînement.'),
         ('Revivez chaque parcours en 3D', 'Votre entraînement sur le vrai paysage, aussi en vidéo. Avec Plus.'),
         ('Défiez la personne que vous étiez hier', 'Deux séances sur le même parcours, côte à côte.'),
         ('Entraînez-vous avec équilibre', 'La charge de chaque semaine, comparée à votre rythme habituel.'),
         ('Toute votre santé, au même endroit', 'Cœur, VO₂ max, sommeil, poids et plus, avec leur évolution dans le temps.'),
         ('Vos tendances, en mots simples', "Avec l'analyse IA de Plus et Max, vos 30 derniers jours expliqués."),
         ('Vos données restent à vous', 'LifeNex lit Santé directement sur votre iPhone.'),
-        ('Synchronisé avec iCloud', 'Analyses IA, objectifs et préférences sur iPhone, iPhone Duo et iPad.'),
     ],
     "de": [
-        ('Deine Energie von der Apple Watch', 'Wie viel Energie du heute hast, für jeden Sport.'),
+        ('Wie viel Energie du heute hast', 'Für jeden Sport, von deiner Apple Watch.'),
+        ('Welche Muskeln bereit sind', 'Die Erholung jedes Muskels, nach jedem Training.'),
+        ('Deine Energiebilanz', 'Fotografiere dein Essen: aufgenommene und verbrannte Kalorien, jeden Tag.'),
         ('Stress und Schlaf von deiner Apple Watch', 'Jeden Morgen siehst du, wie du geschlafen hast und wie es dir geht.'),
-        ('Sieh, welche Muskeln bereit sind', 'Die Erholung jedes Muskels, nach jedem Training.'),
         ('Erlebe jede Strecke in 3D', 'Dein Training in der echten Landschaft, auch als Video. Mit Plus.'),
         ('Fordere dein gestriges Ich heraus', 'Zwei Einheiten auf derselben Strecke, Seite an Seite.'),
         ('Trainiere im Gleichgewicht', 'Deine Belastung jeder Woche, verglichen mit deinem Rhythmus.'),
         ('Deine ganze Gesundheit an einem Ort', 'Herz, VO₂max, Schlaf, Gewicht und mehr, mit dem Verlauf über die Zeit.'),
         ('Deine Trends, in einfachen Worten', 'Mit der KI-Analyse von Plus und Max auch die letzten 30 Tage erklärt.'),
         ('Deine Daten bleiben deine', 'LifeNex liest Health direkt auf deinem iPhone.'),
-        ('Synchron mit iCloud', 'KI-Analysen, Ziele und Einstellungen auf iPhone, iPhone Duo und iPad.'),
     ],
     "es": [
-        ('Tu energía desde el Apple Watch', 'Cuánta energía tienes hoy, para cada deporte.'),
-        ('Estrés y sueño desde tu Apple Watch', 'Cada mañana ves cómo dormiste y cómo estás.'),
+        ('Cuánta energía tienes hoy', 'Para cada deporte, desde tu Apple Watch.'),
         ('Qué músculos están listos', 'La recuperación de cada músculo, después de cada entrenamiento.'),
+        ('Tu balance energético', 'Fotografía tu comida: calorías ingeridas y quemadas, cada día.'),
+        ('Estrés y sueño desde tu Apple Watch', 'Cada mañana ves cómo dormiste y cómo estás.'),
         ('Revive cada ruta en 3D', 'Tu entrenamiento sobre el paisaje real, también en vídeo. Con Plus.'),
         ('Supera a tu yo de ayer', 'Dos sesiones en la misma ruta, una al lado de la otra.'),
         ('Entrena con equilibrio', 'La carga de cada semana, comparada con tu ritmo habitual.'),
         ('Toda tu salud, en un solo lugar', 'Corazón, VO₂ máx., sueño, peso y más, con su evolución en el tiempo.'),
         ('Tus tendencias, en palabras sencillas', 'Con el análisis IA de Plus y Max, también tus últimos 30 días explicados.'),
         ('Tus datos son tuyos', 'LifeNex lee Salud directamente en tu iPhone.'),
-        ('Sincronizado con iCloud', 'Análisis IA, objetivos y preferencias en iPhone, iPhone Duo y iPad.'),
     ],
 }
 
@@ -505,7 +505,7 @@ def shots_html(lang: str) -> str:
     prefix = SHOT_PREFIX[lang]
     blocks = []
     for i, (title, body) in enumerate(STORE_SHOTS[lang], start=1):
-        src = f"{a}store/{prefix}-{i}.jpg?v=4"
+        src = f"{a}store/{prefix}-{i}.jpg?v=5"
         blocks.append(
             f"""        <figure class="shot">
           <a class="shot-frame" href="{src}"><img src="{src}" alt="{title}" loading="lazy"></a>
