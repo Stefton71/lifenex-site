@@ -67,8 +67,6 @@ COPY = {
         "food_sub": "Fotografa il piatto: LifeNex stima calorie e macro e ti mostra il bilancio energetico con lo sport, su iPhone e Apple Watch.",
         "food_long": "tnbkiMsJA88",
         "food_long_title": "Contare le calorie con una foto del piatto | LifeNex",
-        "food_short": "gfPz_-rcsP8",
-        "food_short_title": "Contare le calorie con una foto del piatto (Short)",
         "v3d_h2": "Rivivi ogni percorso in 3D",
         "v3d_p": "Crea il video 3D della tua sessione e condividilo: il volo su tutto il percorso o i momenti salienti, con salite, discese e i punti più spettacolari.",
         "v3d_note": "Salvalo nelle Foto o condividilo con un tocco.",
@@ -543,25 +541,23 @@ def features_html(lang: str) -> str:
 
 
 def food_video_html(c: dict) -> str:
-    """Sezione «Alimentazione e sport» (22 dic 2026): video lungo (solo IT) e Short verticale; niente sezione senza Short."""
-    if not c.get("food_short"):
+    """Sezione «Alimentazione e sport» (22 dic 2026): in italiano il video lungo, largo come quello del giro;
+    in inglese e tedesco lo Short verticale. Senza video nella lingua, niente sezione."""
+    vid = c.get("food_long") or c.get("food_short")
+    if not vid:
         return ""
-    allow = 'allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen'
-    long_html = ""
-    if c.get("food_long"):
-        long_html = (f'        <div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/{c["food_long"]}?rel=0" '
-                     f'title="{c["food_long_title"]}" loading="lazy" {allow}></iframe></div>\n')
-    short_html = (f'        <div class="video-frame video-short"><iframe src="https://www.youtube-nocookie.com/embed/{c["food_short"]}?rel=0" '
-                  f'title="{c["food_short_title"]}" loading="lazy" {allow}></iframe></div>\n')
-    cls = "food-videos" + ("" if long_html else " only-short")
+    title = c["food_long_title"] if c.get("food_long") else c["food_short_title"]
+    frame = "video-frame" if c.get("food_long") else "video-frame video-short"
+    wrap_open, wrap_close = ("", "") if c.get("food_long") else ('      <div class="food-videos only-short">\n', '      </div>\n')
     return f"""
   <section class="section video-section" id="alimentazione">
     <div class="section-inner">
       <h2>{c['food_h2']}</h2>
       <p class="sub">{c['food_sub']}</p>
-      <div class="{cls}">
-{long_html}{short_html}      </div>
-    </div>
+{wrap_open}      <div class="{frame}">
+        <iframe src="https://www.youtube-nocookie.com/embed/{vid}?rel=0" title="{title}" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      </div>
+{wrap_close}    </div>
   </section>
 """
 
