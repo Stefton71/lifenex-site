@@ -63,6 +63,12 @@ COPY = {
         "cta_store": "Scarica su App Store",
         "cta_see": "Esplora l’app",
         "video_id": "hcJJeJJv1AY",
+        "food_h2": "Alimentazione e sport",
+        "food_sub": "Fotografa il piatto: LifeNex stima calorie e macro e ti mostra il bilancio energetico con lo sport, su iPhone e Apple Watch.",
+        "food_long": "tnbkiMsJA88",
+        "food_long_title": "Contare le calorie con una foto del piatto | LifeNex",
+        "food_short": "gfPz_-rcsP8",
+        "food_short_title": "Contare le calorie con una foto del piatto (Short)",
         "v3d_h2": "Rivivi ogni percorso in 3D",
         "v3d_p": "Crea il video 3D della tua sessione e condividilo: il volo su tutto il percorso o i momenti salienti, con salite, discese e i punti più spettacolari.",
         "v3d_note": "Salvalo nelle Foto o condividilo con un tocco.",
@@ -113,6 +119,10 @@ COPY = {
         "cta_store": "Download on the App Store",
         "cta_see": "Explore the app",
         "video_id": "UGWl_lvVl6E",
+        "food_h2": "Nutrition and sport",
+        "food_sub": "Snap your plate: LifeNex estimates calories and macros and shows your energy balance with your sport, on iPhone and Apple Watch.",
+        "food_short": "Z1fx5S1Qu-w",
+        "food_short_title": "Count calories with a photo of your plate (Short)",
         "v3d_h2": "Relive every route in 3D",
         "v3d_p": "Create a 3D video of your session and share it: a flight over the whole route or the highlights, with climbs, descents and the most spectacular spots.",
         "v3d_note": "Save it to Photos or share it in one tap.",
@@ -213,6 +223,10 @@ COPY = {
         "cta_store": "Im App Store laden",
         "cta_see": "App entdecken",
         "video_id": "BMpx37XDeQU",
+        "food_h2": "Ernährung und Sport",
+        "food_sub": "Fotografiere deinen Teller: LifeNex schätzt Kalorien und Makros und zeigt dir deine Energiebilanz mit deinem Sport, auf iPhone und Apple Watch.",
+        "food_short": "FW5NX6U_exA",
+        "food_short_title": "Kalorien zählen mit einem Foto vom Teller (Short)",
         "v3d_h2": "Erlebe jede Route in 3D",
         "v3d_p": "Erstelle ein 3D-Video deiner Einheit und teile es: der Flug über die ganze Route oder die Highlights, mit Anstiegen, Abfahrten und den spektakulärsten Stellen.",
         "v3d_note": "Speichere es in Fotos oder teile es mit einem Tippen.",
@@ -528,6 +542,30 @@ def features_html(lang: str) -> str:
     return "\n".join(blocks)
 
 
+def food_video_html(c: dict) -> str:
+    """Sezione «Alimentazione e sport» (22 dic 2026): video lungo (solo IT) e Short verticale; niente sezione senza Short."""
+    if not c.get("food_short"):
+        return ""
+    allow = 'allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen'
+    long_html = ""
+    if c.get("food_long"):
+        long_html = (f'        <div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/{c["food_long"]}?rel=0" '
+                     f'title="{c["food_long_title"]}" loading="lazy" {allow}></iframe></div>\n')
+    short_html = (f'        <div class="video-frame video-short"><iframe src="https://www.youtube-nocookie.com/embed/{c["food_short"]}?rel=0" '
+                  f'title="{c["food_short_title"]}" loading="lazy" {allow}></iframe></div>\n')
+    cls = "food-videos" + ("" if long_html else " only-short")
+    return f"""
+  <section class="section video-section" id="alimentazione">
+    <div class="section-inner">
+      <h2>{c['food_h2']}</h2>
+      <p class="sub">{c['food_sub']}</p>
+      <div class="{cls}">
+{long_html}{short_html}      </div>
+    </div>
+  </section>
+"""
+
+
 def home_html(lang: str) -> str:
     c = COPY[lang]
     base = PREFIX[lang] if lang != "it" else ""
@@ -552,7 +590,7 @@ def home_html(lang: str) -> str:
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="{CSS[lang]}?v=32">
+  <link rel="stylesheet" href="{CSS[lang]}?v=33">
 {seo_home_head(lang, c)}
 {lang_head(lang, "home")}
 </head>
@@ -608,7 +646,7 @@ def home_html(lang: str) -> str:
       </div>
     </div>
   </section>
-
+{food_video_html(c)}
   <section class="section">
     <div class="section-inner">
       <h2>{c['what_h2']}</h2>
