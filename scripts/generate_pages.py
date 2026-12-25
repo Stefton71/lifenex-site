@@ -713,7 +713,7 @@ PRIVACY = {
     "it": {
         "title": "Privacy — LifeNex",
         "h1": "Informativa sulla privacy",
-        "meta": 'Titolare: Stefano Toncelli · Contatto: <a href="mailto:support@lifenex.it">support@lifenex.it</a><br>Ultimo aggiornamento: 21 dicembre 2026',
+        "meta": 'Titolare: Stefano Toncelli · Contatto: <a href="mailto:support@lifenex.it">support@lifenex.it</a><br>Ultimo aggiornamento: 25 dicembre 2026',
         "nav": "Privacy",
         "contact": "Contatti",
         "back": "Torna alla home",
@@ -757,7 +757,7 @@ PRIVACY = {
       <li>per la chat, un conto legato al codice anonimo del tuo account Apple: quante domande gratuite hai usato, il credito comprato e quanto ne resta, e per ogni domanda solo i token usati e il costo, mai il testo della domanda o della risposta; per i pacchetti comprati, l’identificativo della transazione Apple, il prodotto, il prezzo e il paese dello store;</li>
       <li>un identificativo casuale del dispositivo, il suo token per le notifiche e un’impronta non reversibile del codice che Apple assegna al download;</li>
       <li>dati tecnici del dispositivo: modello, versione di iOS e dell’app, paese dello store, se è abbinato un Apple Watch e i modelli degli orologi che registrano il battito in Salute (solo marca e modello, mai le misure);</li>
-      <li>date di apertura, quante volte usi pagine, funzioni e grafici, anche per tipo di sport, solo il numero e mai i valori, e quali messaggi dell’app hai visto;</li>
+      <li>date di apertura, quando e quante volte usi pagine, funzioni e grafici, anche per tipo di sport, mai i valori, e quali messaggi dell’app hai visto;</li>
       <li>se rispondi a un questionario nell’app, le risposte che scegli e il testo che scrivi (fino a 300 caratteri). Ti chiediamo di non scriverci dati personali o di salute.</li>
     </ul>
     <p>Servono per l’assistenza e le statistiche d’uso, compreso sapere se l’app è ancora installata. Non contengono nome, email o Apple ID, non vengono condivisi con terzi né usati per il tracciamento. Li cancelliamo automaticamente dopo 24 mesi senza utilizzo. Per farli cancellare prima scrivi al contatto qui sotto.</p>
@@ -788,7 +788,7 @@ PRIVACY = {
     "en": {
         "title": "Privacy — LifeNex",
         "h1": "Privacy policy",
-        "meta": 'Controller: Stefano Toncelli · Contact: <a href="mailto:support@lifenex.it">support@lifenex.it</a><br>Last updated: 21 December 2026',
+        "meta": 'Controller: Stefano Toncelli · Contact: <a href="mailto:support@lifenex.it">support@lifenex.it</a><br>Last updated: 25 December 2026',
         "nav": "Privacy",
         "contact": "Contact",
         "back": "Back to home",
@@ -832,7 +832,7 @@ PRIVACY = {
       <li>for the chat, an account linked to the anonymous code of your Apple account: how many free questions you have used, the credit bought and how much is left, and for each question only the tokens used and the cost, never the text of the question or the answer; for packs you buy, the Apple transaction identifier, product, price and store country;</li>
       <li>a random device identifier, its notification token and an irreversible fingerprint of the code Apple assigns to the download;</li>
       <li>technical device data: model, iOS and app version, store country, whether an Apple Watch is paired and the models of the watches that record heart rate in Health (make and model only, never the readings);</li>
-      <li>opening dates, how many times you use pages, features and charts, also by type of sport, the number only and never the values, and which app messages you saw;</li>
+      <li>opening dates, when and how many times you use pages, features and charts, also by type of sport, never the values, and which app messages you saw;</li>
       <li>if you answer a questionnaire in the app, the answers you pick and the text you write (up to 300 characters). Please don’t include personal or health details.</li>
     </ul>
     <p>They are used for support and usage statistics, including knowing whether the app is still installed. They contain no name, email or Apple ID, and are not shared with third parties or used for tracking. We delete them automatically after 24 months without use. To have them deleted sooner, write to the contact below.</p>
@@ -863,7 +863,7 @@ PRIVACY = {
     "fr": {
         "title": "Confidentialité — LifeNex",
         "h1": "Politique de confidentialité",
-        "meta": 'Responsable : Stefano Toncelli · Contact : <a href="mailto:support@lifenex.it">support@lifenex.it</a><br>Dernière mise à jour : 21 décembre 2026',
+        "meta": 'Responsable : Stefano Toncelli · Contact : <a href="mailto:support@lifenex.it">support@lifenex.it</a><br>Dernière mise à jour : 25 décembre 2026',
         "nav": "Confidentialité",
         "contact": "Contact",
         "back": "Retour à l’accueil",
@@ -907,7 +907,7 @@ PRIVACY = {
       <li>pour le chat, un compte lié au code anonyme de votre compte Apple : combien de questions gratuites vous avez utilisées, le crédit acheté et ce qu’il en reste, et pour chaque question uniquement les jetons utilisés et le coût, jamais le texte de la question ou de la réponse ; pour les packs achetés, l’identifiant de transaction Apple, le produit, le prix et le pays du store ;</li>
       <li>un identifiant aléatoire de l’appareil, son jeton de notifications et une empreinte irréversible du code qu’Apple attribue au téléchargement ;</li>
       <li>des données techniques de l’appareil : modèle, version d’iOS et de l’app, pays de l’App Store, présence d’une Apple Watch jumelée et modèles des montres qui enregistrent la fréquence cardiaque dans Santé (marque et modèle uniquement, jamais les mesures) ;</li>
-      <li>les dates d’ouverture, le nombre d’utilisations des pages, fonctions et graphiques, y compris par type de sport, uniquement le nombre et jamais les valeurs, et les messages de l’app que vous avez vus ;</li>
+      <li>les dates d’ouverture, quand et combien de fois vous utilisez les pages, fonctions et graphiques, y compris par type de sport, jamais les valeurs, et les messages de l’app que vous avez vus ;</li>
       <li>si vous répondez à un questionnaire dans l’app, les réponses choisies et le texte écrit (300 caractères au plus). Merci de ne pas y mettre de données personnelles ou de santé.</li>
     </ul>
     <p>Elles servent à l’assistance et aux statistiques d’utilisation, y compris pour savoir si l’app est toujours installée. Elles ne contiennent ni nom, ni e-mail, ni identifiant Apple, et ne sont ni partagées avec des tiers ni utilisées pour le suivi. Nous les supprimons automatiquement après 24 mois sans utilisation. Pour les faire supprimer plus tôt, écrivez au contact ci-dessous.</p>
@@ -938,7 +938,7 @@ PRIVACY = {
     "de": {
         "title": "Datenschutz — LifeNex",
         "h1": "Datenschutzerklärung",
-        "meta": 'Verantwortlich: Stefano Toncelli · Kontakt: <a href="mailto:support@lifenex.it">support@lifenex.it</a><br>Stand: 21. Dezember 2026',
+        "meta": 'Verantwortlich: Stefano Toncelli · Kontakt: <a href="mailto:support@lifenex.it">support@lifenex.it</a><br>Stand: 25. Dezember 2026',
         "nav": "Datenschutz",
         "contact": "Kontakt",
         "back": "Zur Startseite",
@@ -982,7 +982,7 @@ PRIVACY = {
       <li>für den Chat ein Konto, verknüpft mit dem anonymen Code deines Apple-Accounts: wie viele kostenlose Fragen du genutzt hast, das gekaufte Guthaben und was davon übrig ist, und für jede Frage nur die verwendeten Tokens und die Kosten, nie der Text der Frage oder der Antwort; für gekaufte Pakete die Apple-Transaktionskennung, das Produkt, der Preis und das Store-Land;</li>
       <li>eine zufällige Gerätekennung, sein Token für Mitteilungen und ein nicht umkehrbarer Fingerabdruck des Codes, den Apple dem Download zuweist;</li>
       <li>technische Gerätedaten: Modell, iOS- und App-Version, App-Store-Land, ob eine Apple Watch gekoppelt ist, und die Modelle der Uhren, die die Herzfrequenz in Health aufzeichnen (nur Marke und Modell, nie die Messwerte);</li>
-      <li>Öffnungsdaten, wie oft du Seiten, Funktionen und Diagramme nutzt, auch nach Sportart, nur die Anzahl und nie die Werte, und welche App-Mitteilungen du gesehen hast;</li>
+      <li>Öffnungsdaten, wann und wie oft du Seiten, Funktionen und Diagramme nutzt, auch nach Sportart, nie die Werte, und welche App-Mitteilungen du gesehen hast;</li>
       <li>wenn du in der App einen Fragebogen beantwortest, die gewählten Antworten und den Text, den du schreibst (bis zu 300 Zeichen). Bitte keine persönlichen oder Gesundheitsdaten.</li>
     </ul>
     <p>Sie dienen dem Support und der Nutzungsstatistik, auch um zu wissen, ob die App noch installiert ist. Sie enthalten keinen Namen, keine E-Mail und keine Apple-ID und werden weder an Dritte weitergegeben noch zum Tracking verwendet. Wir löschen sie automatisch nach 24 Monaten ohne Nutzung. Um sie früher löschen zu lassen, schreibe an den Kontakt unten.</p>
@@ -1013,7 +1013,7 @@ PRIVACY = {
     "es": {
         "title": "Privacidad — LifeNex",
         "h1": "Política de privacidad",
-        "meta": 'Responsable: Stefano Toncelli · Contacto: <a href="mailto:support@lifenex.it">support@lifenex.it</a><br>Última actualización: 21 de diciembre de 2026',
+        "meta": 'Responsable: Stefano Toncelli · Contacto: <a href="mailto:support@lifenex.it">support@lifenex.it</a><br>Última actualización: 25 de diciembre de 2026',
         "nav": "Privacidad",
         "contact": "Contacto",
         "back": "Volver al inicio",
@@ -1057,7 +1057,7 @@ PRIVACY = {
       <li>para el chat, una cuenta vinculada al código anónimo de tu cuenta de Apple: cuántas preguntas gratuitas has usado, el crédito comprado y cuánto queda, y por cada pregunta solo los tokens usados y el coste, nunca el texto de la pregunta o de la respuesta; para los paquetes comprados, el identificador de la transacción de Apple, el producto, el precio y el país de la tienda;</li>
       <li>un identificador aleatorio del dispositivo, su token de notificaciones y una huella no reversible del código que Apple asigna a la descarga;</li>
       <li>datos técnicos del dispositivo: modelo, versión de iOS y de la app, país de la tienda, si hay un Apple Watch enlazado y los modelos de los relojes que registran la frecuencia cardíaca en Salud (solo marca y modelo, nunca las mediciones);</li>
-      <li>fechas de apertura, cuántas veces usas páginas, funciones y gráficos, también por tipo de deporte, solo el número y nunca los valores, y qué mensajes de la app has visto;</li>
+      <li>fechas de apertura, cuándo y cuántas veces usas páginas, funciones y gráficos, también por tipo de deporte, nunca los valores, y qué mensajes de la app has visto;</li>
       <li>si respondes a un cuestionario en la app, las respuestas que eliges y el texto que escribes (hasta 300 caracteres). Te pedimos que no incluyas datos personales ni de salud.</li>
     </ul>
     <p>Sirven para la asistencia y las estadísticas de uso, también para saber si la app sigue instalada. No contienen nombre, email ni Apple ID, y no se comparten con terceros ni se usan para seguimiento. Los borramos automáticamente tras 24 meses sin uso. Para que los borremos antes, escribe al contacto de abajo.</p>
