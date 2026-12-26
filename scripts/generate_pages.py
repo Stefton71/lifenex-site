@@ -1170,7 +1170,7 @@ TERMS = {
     "it": {
         "title": "Termini di utilizzo — LifeNex",
         "h1": "Termini di utilizzo",
-        "meta": 'Titolare: Stefano Toncelli · Contatto: <a href="mailto:support@lifenex.it">support@lifenex.it</a><br>Ultimo aggiornamento: 21 dicembre 2026',
+        "meta": 'Titolare: Stefano Toncelli · Contatto: <a href="mailto:support@lifenex.it">support@lifenex.it</a><br>Ultimo aggiornamento: 26 dicembre 2026',
         "body": """
     <p>Usando LifeNex accetti questi termini. Se non sei d’accordo, non usare l’app.</p>
 
@@ -1205,6 +1205,9 @@ TERMS = {
       <li>I rimborsi seguono le regole Apple; se Apple rimborsa un pacchetto, il suo credito viene tolto.</li>
     </ul>
 
+    <h2>Fonti dei valori nutrizionali della chat</h2>
+    <p>Quando la chat parla di quanto contiene un alimento in generale usa valori medi presi da: tabelle di composizione degli alimenti del <strong>CREA</strong>, Centro di ricerca Alimenti e Nutrizione (<a href="https://www.alimentinutrizione.it" rel="noopener noreferrer">alimentinutrizione.it</a>); <strong>banca dati svizzera dei valori nutritivi</strong>, versione 7.1, Ufficio federale della sicurezza alimentare e di veterinaria (<a href="https://naehrwertdaten.ch" rel="noopener noreferrer">naehrwertdaten.ch</a>); <strong>USDA FoodData Central</strong>, SR Legacy (<a href="https://fdc.nal.usda.gov" rel="noopener noreferrer">fdc.nal.usda.gov</a>). Se un alimento non c’è, la chat dà una stima. Questi enti non hanno partecipato all’app e non la approvano.</p>
+
     <h2>Responsabilità</h2>
     <p>Non è obbligatorio un account LifeNex. Sei responsabile dell’uso dell’app e delle decisioni che prendi. LifeNex non è responsabile di danni derivanti da un uso non conforme o da dati Salute incompleti o errati.</p>
 
@@ -1220,7 +1223,7 @@ TERMS = {
     "en": {
         "title": "Terms of use — LifeNex",
         "h1": "Terms of use",
-        "meta": 'Controller: Stefano Toncelli · Contact: <a href="mailto:support@lifenex.it">support@lifenex.it</a><br>Last updated: 21 December 2026',
+        "meta": 'Controller: Stefano Toncelli · Contact: <a href="mailto:support@lifenex.it">support@lifenex.it</a><br>Last updated: 26 December 2026',
         "body": """
     <p>By using LifeNex you agree to these terms. If you do not agree, do not use the app.</p>
 
@@ -1255,6 +1258,9 @@ TERMS = {
       <li>Refunds follow Apple’s rules; if Apple refunds a pack, its credit is removed.</li>
     </ul>
 
+    <h2>Sources of the chat’s nutritional values</h2>
+    <p>When the chat talks about what a food generally contains, it uses average values taken from: the food composition tables of <strong>CREA</strong>, the Italian Research Centre for Food and Nutrition (<a href="https://www.alimentinutrizione.it" rel="noopener noreferrer">alimentinutrizione.it</a>); the <strong>Swiss Food Composition Database</strong>, version 7.1, Federal Food Safety and Veterinary Office (<a href="https://naehrwertdaten.ch" rel="noopener noreferrer">naehrwertdaten.ch</a>); <strong>USDA FoodData Central</strong>, SR Legacy (<a href="https://fdc.nal.usda.gov" rel="noopener noreferrer">fdc.nal.usda.gov</a>). If a food is not listed, the chat gives an estimate. These bodies did not take part in the app and do not endorse it.</p>
+
     <h2>Responsibility</h2>
     <p>No LifeNex account is required. You are responsible for how you use the app and the decisions you make. LifeNex is not liable for damages from non-compliant use or incomplete or inaccurate Health data.</p>
 
@@ -1270,7 +1276,7 @@ TERMS = {
     "fr": {
         "title": "Conditions d’utilisation — LifeNex",
         "h1": "Conditions d’utilisation",
-        "meta": 'Responsable : Stefano Toncelli · Contact : <a href="mailto:support@lifenex.it">support@lifenex.it</a><br>Dernière mise à jour : 21 décembre 2026',
+        "meta": 'Responsable : Stefano Toncelli · Contact : <a href="mailto:support@lifenex.it">support@lifenex.it</a><br>Dernière mise à jour : 26 décembre 2026',
         "body": """
     <p>En utilisant LifeNex, vous acceptez ces conditions. Sinon, n’utilisez pas l’app.</p>
 
@@ -1304,6 +1310,9 @@ TERMS = {
       <li>Les remboursements suivent les règles d’Apple ; si Apple rembourse un pack, son crédit est retiré.</li>
     </ul>
 
+    <h2>Sources des valeurs nutritionnelles du chat</h2>
+    <p>Quand le chat indique ce que contient un aliment en général, il utilise des valeurs moyennes issues : des tables de composition des aliments du <strong>CREA</strong>, centre de recherche italien Alimentation et Nutrition (<a href="https://www.alimentinutrizione.it" rel="noopener noreferrer">alimentinutrizione.it</a>) ; de la <strong>Base de données suisse des valeurs nutritives</strong>, version 7.1, Office fédéral de la sécurité alimentaire et des affaires vétérinaires (<a href="https://naehrwertdaten.ch" rel="noopener noreferrer">naehrwertdaten.ch</a>) ; de l’<strong>USDA FoodData Central</strong>, SR Legacy (<a href="https://fdc.nal.usda.gov" rel="noopener noreferrer">fdc.nal.usda.gov</a>). Si un aliment n’y figure pas, le chat donne une estimation. Ces organismes n’ont pas participé à l’app et ne la cautionnent pas.</p>
+
     <h2>Responsabilité</h2>
     <p>Aucun compte LifeNex n’est obligatoire. Vous êtes responsable de l’usage de l’app et de vos décisions.</p>
 
@@ -1316,7 +1325,7 @@ TERMS = {
     "de": {
         "title": "Nutzungsbedingungen — LifeNex",
         "h1": "Nutzungsbedingungen",
-        "meta": 'Verantwortlich: Stefano Toncelli · Kontakt: <a href="mailto:support@lifenex.it">support@lifenex.it</a><br>Stand: 21. Dezember 2026',
+        "meta": 'Verantwortlich: Stefano Toncelli · Kontakt: <a href="mailto:support@lifenex.it">support@lifenex.it</a><br>Stand: 26. Dezember 2026',
         "body": """
     <p>Mit der Nutzung von LifeNex akzeptierst du diese Bedingungen. Wenn nicht, verwende die App nicht.</p>
 
@@ -1350,6 +1359,9 @@ TERMS = {
       <li>Erstattungen folgen den Regeln von Apple; erstattet Apple ein Paket, wird sein Guthaben entfernt.</li>
     </ul>
 
+    <h2>Quellen der Nährwerte im Chat</h2>
+    <p>Wenn der Chat angibt, was ein Lebensmittel allgemein enthält, verwendet er Durchschnittswerte aus: den Nährwerttabellen des <strong>CREA</strong>, des italienischen Forschungszentrums für Lebensmittel und Ernährung (<a href="https://www.alimentinutrizione.it" rel="noopener noreferrer">alimentinutrizione.it</a>); der <strong>Schweizer Nährwertdatenbank</strong>, Version 7.1, Bundesamt für Lebensmittelsicherheit und Veterinärwesen (<a href="https://naehrwertdaten.ch" rel="noopener noreferrer">naehrwertdaten.ch</a>); <strong>USDA FoodData Central</strong>, SR Legacy (<a href="https://fdc.nal.usda.gov" rel="noopener noreferrer">fdc.nal.usda.gov</a>). Fehlt ein Lebensmittel, gibt der Chat eine Schätzung an. Diese Stellen waren nicht an der App beteiligt und empfehlen sie nicht.</p>
+
     <h2>Verantwortung</h2>
     <p>Kein LifeNex-Konto erforderlich. Du bist für die Nutzung der App und deine Entscheidungen verantwortlich.</p>
 
@@ -1362,7 +1374,7 @@ TERMS = {
     "es": {
         "title": "Términos de uso — LifeNex",
         "h1": "Términos de uso",
-        "meta": 'Responsable: Stefano Toncelli · Contacto: <a href="mailto:support@lifenex.it">support@lifenex.it</a><br>Última actualización: 21 de diciembre de 2026',
+        "meta": 'Responsable: Stefano Toncelli · Contacto: <a href="mailto:support@lifenex.it">support@lifenex.it</a><br>Última actualización: 26 de diciembre de 2026',
         "body": """
     <p>Al usar LifeNex aceptas estos términos. Si no estás de acuerdo, no uses la app.</p>
 
@@ -1396,6 +1408,9 @@ TERMS = {
       <li>El crédito del paquete baja según el coste real de cada respuesta: el número de preguntas indicado es una estimación y depende de lo complejas que sean. El crédito no caduca, está vinculado a tu cuenta de Apple y no se puede cambiar por dinero.</li>
       <li>Los reembolsos siguen las reglas de Apple; si Apple reembolsa un paquete, se retira su crédito.</li>
     </ul>
+
+    <h2>Fuentes de los valores nutricionales del chat</h2>
+    <p>Cuando el chat habla de lo que contiene un alimento en general, usa valores medios tomados de: las tablas de composición de alimentos del <strong>CREA</strong>, centro italiano de investigación en Alimentación y Nutrición (<a href="https://www.alimentinutrizione.it" rel="noopener noreferrer">alimentinutrizione.it</a>); la <strong>base de datos suiza de valores nutritivos</strong>, versión 7.1, Oficina Federal de Seguridad Alimentaria y Veterinaria (<a href="https://naehrwertdaten.ch" rel="noopener noreferrer">naehrwertdaten.ch</a>); <strong>USDA FoodData Central</strong>, SR Legacy (<a href="https://fdc.nal.usda.gov" rel="noopener noreferrer">fdc.nal.usda.gov</a>). Si un alimento no está, el chat da una estimación. Estos organismos no han participado en la app ni la avalan.</p>
 
     <h2>Responsabilidad</h2>
     <p>No hace falta una cuenta de LifeNex. Eres responsable del uso de la app y de las decisiones que tomes. LifeNex no se hace responsable de daños derivados de un uso no conforme o de datos de Salud incompletos o erróneos.</p>
