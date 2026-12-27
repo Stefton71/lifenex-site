@@ -334,6 +334,9 @@ a:hover { text-decoration: underline; }
 }
 
 /* Alimentazione e sport: video lungo + Short verticale affiancati (22 dic 2026) */
+.food-store { margin: 1.5rem 0 0; }
+.food-store.centered { text-align: center; }
+.food-store .store-badge img { height: 48px; width: auto; }
 .food-videos {
   display: grid;
   grid-template-columns: minmax(0, 1fr) 300px;

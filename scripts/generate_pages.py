@@ -418,6 +418,8 @@ PAGE_SUFFIX = {"home": "", "privacy": "privacy/", "terms": "terms/"}
 
 APP_STORE_ID = "6804388724"
 APP_STORE_URL = "https://apps.apple.com/app/id6804388724"
+# Pagina prodotto «Alimentazione» in App Store: il link resta lo stesso quando Apple approva una versione nuova.
+FOOD_STORE_URL = APP_STORE_URL + "?ppid=02189a7f-ba31-4227-adde-7d5b476926b1"
 OG_LOCALE = {"it": "it_IT", "en": "en_US", "fr": "fr_FR", "de": "de_DE", "es": "es_ES"}
 
 
@@ -540,7 +542,7 @@ def features_html(lang: str) -> str:
     return "\n".join(blocks)
 
 
-def food_video_html(c: dict) -> str:
+def food_video_html(c: dict, lang: str) -> str:
     """Sezione «Alimentazione e sport» (22 dic 2026): in italiano il video lungo, largo come quello del giro;
     in inglese e tedesco lo Short verticale. Senza video nella lingua, niente sezione."""
     vid = c.get("food_long") or c.get("food_short")
@@ -557,7 +559,12 @@ def food_video_html(c: dict) -> str:
 {wrap_open}      <div class="{frame}">
         <iframe src="https://www.youtube-nocookie.com/embed/{vid}?rel=0" title="{title}" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
       </div>
-{wrap_close}    </div>
+{wrap_close}      <p class="{'food-store' if c.get('food_long') else 'food-store centered'}">
+        <a class="store-badge" href="{FOOD_STORE_URL}" rel="noopener noreferrer">
+          <img src="{ASSET[lang]}badges/app-store-{lang}.svg?v=2" alt="{c['cta_store']}" height="48" width="144">
+        </a>
+      </p>
+    </div>
   </section>
 """
 
@@ -586,7 +593,7 @@ def home_html(lang: str) -> str:
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="{CSS[lang]}?v=33">
+  <link rel="stylesheet" href="{CSS[lang]}?v=34">
 {seo_home_head(lang, c)}
 {lang_head(lang, "home")}
 </head>
@@ -642,7 +649,7 @@ def home_html(lang: str) -> str:
       </div>
     </div>
   </section>
-{food_video_html(c)}
+{food_video_html(c, lang)}
   <section class="section">
     <div class="section-inner">
       <h2>{c['what_h2']}</h2>
